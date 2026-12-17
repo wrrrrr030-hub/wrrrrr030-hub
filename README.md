@@ -16,7 +16,7 @@
 
 阅读复盘 · 无需注册 · 本地数据存储
 
-**[在线使用](https://wrrrrr030-hub.github.io/ielts-reading-lab/)** · [使用指南](./reading-lab-guide.md) · [AI 指令](./reading-lab-prompt.txt) · [JSON 示例](./reading-lab-example.json)
+**[在线使用](https://wrrrrr030-hub.github.io/ielts-reading-lab/)** · [使用指南与 AI 工具包](./reading-lab-guide.md)
 
 <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./reading-lab-cover.png" width="100%" alt="IELTS Reading Lab 产品示意"></a>
 
@@ -28,7 +28,7 @@
 
 词汇管理与拼写训练 · 账号登录 · 云端同步 · 公开测试版
 
-**[在线使用](https://visionary-kangaroo-3617bf.netlify.app/)** · [使用指南](./spellbook-guide.md) · [AI 指令](./spellbook-prompt.txt) · [JSON 示例](./spellbook-example.json)
+**[在线使用](https://visionary-kangaroo-3617bf.netlify.app/)** · [使用指南与 AI 工具包](./spellbook-guide.md)
 
 <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./spellbook-cover.png" width="100%" alt="IELTS Spellbook 产品示意"></a>
 
@@ -42,7 +42,7 @@
 
 ## Quick Start · AI 辅助导入
 
-准备学习材料 → 上传示例 JSON 和 AI 指令至 ChatGPT / 豆包 → 核对生成的 JSON → 导入相应学习工具。
+准备学习材料 → 打开对应使用指南 → 复制 AI 指令并下载示例 JSON → 提交给 ChatGPT / 豆包 → 核对并导入生成的文件。
 
 首次使用建议先下载对应 JSON 示例体验。无需配置 API，外部 AI 服务的使用额度由其自身规则决定。示例为原创演示资料，非官方雅思真题。
 

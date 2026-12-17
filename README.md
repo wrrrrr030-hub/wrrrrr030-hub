@@ -2,66 +2,65 @@
 
 # IELTS Learning Tools
 
-### Make every practice count.
+Independent tools for better learning.
 
-让每一次练习，都成为有效的积累。
-
-Free learning tools · Continuous improvement
+雅思学习工具 · 持续开发与免费分享
 
 </div>
 
-<br>
+## 01 — IELTS Reading Lab
 
-## Explore the tools
+<a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">
+  <img src="./reading-lab-cover.png" width="100%" alt="IELTS Reading Lab">
+</a>
 
-### IELTS Reading Lab
+将阅读原文、错题、词汇与学习笔记整合为一个结构化复盘工作台。
 
-![Reading Lab Preview](./下载.png)
+双语阅读 · 错题诊断 · 知识管理 · 学习分析
 
-**雅思阅读复盘与学习分析工作台**
-
-将阅读原文、错题、词汇与学习笔记整合为完整的复盘体系。
-
-| 阅读复盘 | 知识管理 |
-| :--- | :--- |
-| 中英双语阅读 | 词汇与同义替换 |
-| 错题深度诊断 | 长难句解析 |
-| 学习进度分析 | 笔记与原文高亮 |
-
-[![Open Website](https://img.shields.io/badge/立即使用-Open_Website-244C71?style=for-the-badge)](https://wrrrrr030-hub.github.io/ielts-reading-lab/)
-
-免费使用 · 无需注册 · 无需下载
+[![Open Website](https://img.shields.io/badge/在线使用-244C71?style=for-the-badge)](https://wrrrrr030-hub.github.io/ielts-reading-lab/)
 
 [项目详情](https://github.com/wrrrrr030-hub/ielts-reading-lab) · [使用反馈](https://github.com/wrrrrr030-hub/ielts-reading-lab/issues)
 
----
+免费使用 · 无需注册 · 本地数据存储
 
-### IELTS Spellbook
+## In the works
 
-**雅思词汇管理与拼写训练**
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-听音拼写 · 错题复习 · 词汇掌握追踪 · 账号云端同步
+<h3>02 — IELTS Spellbook</h3>
 
-`Coming Soon` 公开访问入口准备中
+词汇管理与拼写训练
 
----
+个人词库、听音拼写、错误分析与云端同步。
 
-### IELTS Listening Lab
+<code>Coming Soon</code>
 
-**雅思听力训练与精听复盘**
+</td>
+<td width="50%" valign="top">
 
-`In Development` 持续开发中
+<h3>03 — IELTS Listening Lab</h3>
+
+听力训练与精听复盘
+
+听力练习、错题分析与专项训练。
+
+<code>In Development</code>
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-### Built for learners.
+**Built for learners.**
 
-持续开发，免费分享。
+持续开发 · 免费分享 · 欢迎反馈
 
-如果这些工具对你有所帮助，欢迎 Star 项目或 Follow 主页。
-
-[Feedback · 功能建议](https://github.com/wrrrrr030-hub/ielts-reading-lab/issues)
+[Star Project](https://github.com/wrrrrr030-hub/ielts-reading-lab) · [Feedback](https://github.com/wrrrrr030-hub/ielts-reading-lab/issues)
 
 </div>

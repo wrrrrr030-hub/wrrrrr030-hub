@@ -16,6 +16,8 @@ Free learning tools · Continuous improvement
 
 ### IELTS Reading Lab
 
+![Reading Lab Preview](./下载.png)
+
 **雅思阅读复盘与学习分析工作台**
 
 将阅读原文、错题、词汇与学习笔记整合为完整的复盘体系。

@@ -1,0 +1,11 @@
+IELTS Spellbook V8.8.1｜AI 词汇整理指令
+
+请把我上传的词汇表、听写笔记或截图整理为可导入 Spellbook 的 UTF-8 JSON 文件。以 spellbook-example.json 为结构参考，不复制其中的示例单词。
+
+顶层对象包含 schema（固定 spellbook.words.v2）、source（真实来源，未知为空字符串）、default_parts（已知时为 P1–P4 的数组，未知为空字符串）、words（1–1000 条记录；文件不超过 2MB）。每条记录包含 word（正确英文单词或短语）、chinese（中文释义，无法确认留空）、is_error（布尔值）、wrong_spelling（实际错拼或空字符串）、note（学习备注）、parts（P1–P4 数组，未知为空字符串）、needs_review（布尔值）。可以用每行 source 覆盖顶层来源。
+
+普通生词或笔记：is_error=false，wrong_spelling=""。只有材料明确记录真实错拼事件时才设 is_error=true，记录原始错拼（不能与正确单词相同）。不要把生词、OCR 不确定项或猜测的错拼当成真实错误；无法辨认的单词不要强行生成，释义或来源不确定则留空或标记 needs_review=true。若确有错题事件但原始错拼未记录，可保留空字符串并注明证据边界。
+
+每个有明确证据的错误事件使用稳定且唯一的 event_id（字符串，最多160字符），如来源中已有事件编号则复用；同一次事件重复整理必须保持同一个 ID，不同真实事件不得复用。无法确定事件身份时不要杜撰可重复计数的事件，先请求我核对。普通笔记无需 event_id。同一普通单词可合并来源、Part 和备注，勿将重复出现自动计为错误。不同 Part 用数组，例如 ["P1","P4"]；未知 Part 不猜测，导入时由我确认。word 最多200字符，wrong_spelling 最多300字符。
+
+输出有效 JSON，无代码围栏、注释、尾逗号、账号信息或数据库字段。不生成历史练习次数、掌握状态、密码或用户 ID。支持附件时生成 spellbook-import.json，否则仅输出纯 JSON 文本供我保存为 UTF-8 .json。

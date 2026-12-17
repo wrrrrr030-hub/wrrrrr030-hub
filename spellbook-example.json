@@ -1,0 +1,53 @@
+{
+  "schema": "spellbook.words.v2",
+  "source": "原创演示词库（非真实错题）",
+  "default_parts": [
+    "P1"
+  ],
+  "words": [
+    {
+      "word": "appointment",
+      "chinese": "预约",
+      "is_error": false,
+      "wrong_spelling": "",
+      "note": "make an appointment",
+      "parts": [
+        "P1"
+      ],
+      "needs_review": false
+    },
+    {
+      "word": "library",
+      "chinese": "图书馆",
+      "is_error": false,
+      "wrong_spelling": "",
+      "note": "注意拼写顺序",
+      "parts": [
+        "P2"
+      ],
+      "needs_review": false
+    },
+    {
+      "word": "research",
+      "chinese": "研究",
+      "is_error": false,
+      "wrong_spelling": "",
+      "note": "research methods",
+      "parts": [
+        "P3"
+      ],
+      "needs_review": false
+    },
+    {
+      "word": "environment",
+      "chinese": "环境",
+      "is_error": false,
+      "wrong_spelling": "",
+      "note": "environmental 为形容词",
+      "parts": [
+        "P4"
+      ],
+      "needs_review": false
+    }
+  ]
+}

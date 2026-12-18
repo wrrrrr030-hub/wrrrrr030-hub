@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="74" viewBox="0 0 400 74">
+<style>.surface{fill:#F7F4F0;stroke:#DFD7CE}.title{fill:#413C38}.sub{fill:#73675D}.arrow{stroke:#817368}@media(prefers-color-scheme:dark){.surface{fill:#282421;stroke:#51473E}.title{fill:#F1EBE3}.sub{fill:#C2B4A6}.arrow{stroke:#C2B4A6}}</style>
+<rect class="surface" x=".5" y=".5" width="399" height="73" rx="8"/>
+<text class="title" x="200" y="29" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">IELTS Writing Lab</text>
+<text class="sub" x="200" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12">Academic Task 1 review</text>
+<path class="arrow" d="M 374 29 l 7 -7 m -7 0 h 7 v 7" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

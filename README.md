@@ -17,8 +17,8 @@
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
   <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;&nbsp; · &nbsp;
-  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/nav-feedback.svg" alt="Feedback" height="34"></a>
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/89ecad37a099d165556fef2cd2e7f02f97da8b55/nav-feedback.svg" alt="Feedback" height="34"></a>
 </p>
 
 ---
@@ -32,8 +32,8 @@
 
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/project-link-reading.svg" alt="Open Reading Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="./project-link-source.svg" alt="Source" height="27"></a>&nbsp;<a href="./reading-lab-guide.md"><img src="./project-link-guide.svg" alt="Reading Lab Guide" height="27"></a>
-  <img src="./profile-spacer.svg" width="21.5%" height="1" alt="">
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="./project-link-guide.svg" alt="Spellbook Guide" height="27"></a><img src="./profile-spacer.svg" width="2.5%" height="1" alt="">
+  <img src="./profile-spacer.svg" width="22.2%" height="1" alt="">
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="./project-link-guide.svg" alt="Spellbook Guide" height="27"></a><img src="./profile-spacer.svg" width="1.8%" height="1" alt="">
 </p>
 
 <h4 align="center">Other projects</h4>

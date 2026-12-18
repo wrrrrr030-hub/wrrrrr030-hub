@@ -37,8 +37,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab">IELTS Writing Lab</a> — Academic Task 1 review<br>
-  IELTS Listening Lab — <em>In development</em>
+  <img src="./profile-spacer.svg" width="3%" height="1" alt=""><a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><strong>IELTS Writing Lab</strong></a>
+  <img src="./profile-spacer.svg" width="30%" height="1" alt="">
+  <strong>IELTS Listening Lab</strong><br>
+  <em>Academic Task 1 review</em>
+  <img src="./profile-spacer.svg" width="31%" height="1" alt="">
+  <em>In development</em>
 </p>
 
 ---

@@ -34,8 +34,8 @@
 
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Reading Lab</a> · <a href="https://github.com/wrrrrr030-hub/ielts-reading-lab">Source</a> · <a href="./reading-lab-guide.md">Guide</a>
-  &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/">Spellbook</a> · <a href="./spellbook-guide.md">Guide</a>
+  <img src="./profile-spacer.svg" width="27.5%" height="1" alt="">
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/">Spellbook</a> · <a href="./spellbook-guide.md">Guide</a><img src="./profile-spacer.svg" width="2%" height="1" alt="">
 </p>
 
 <p align="center">

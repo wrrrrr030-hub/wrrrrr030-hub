@@ -15,10 +15,10 @@
 <p align="center">Creating things I wish existed.</p>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="./nav-feedback.svg" alt="Feedback" height="34"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/68766468d8a7a7d38744c2a9d3be4513081b2beb/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/68766468d8a7a7d38744c2a9d3be4513081b2beb/nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/68766468d8a7a7d38744c2a9d3be4513081b2beb/nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/68766468d8a7a7d38744c2a9d3be4513081b2beb/nav-feedback.svg" alt="Feedback" height="34"></a>
 </p>
 
 ---

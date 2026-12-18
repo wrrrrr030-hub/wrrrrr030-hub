@@ -2,25 +2,23 @@
   <img src="./vera-sunset-wide.webp" alt="Sunset at sea with a silhouette aboard a sailboat" width="100%">
 </p>
 
+<p align="right"><em>Always a work in progress.</em></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./vera-signature-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./vera-signature-light.png">
-<p align="center"><em>Always a work in progress.</em></p>
-    
     <img src="./vera-signature-light.png" width="280" alt="Vera Wan">
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Reading Lab</a> &nbsp; | &nbsp;
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/">Spellbook</a> &nbsp; | &nbsp;
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab">Writing Lab</a> &nbsp; | &nbsp;
-  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues">Feedback</a>
-</p>
+<p align="center">Creating things I wish existed.</p>
 
 <p align="center">
-  Creating things I wish existed.
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="./nav-feedback.svg" alt="Feedback" height="34"></a>
 </p>
 
 ---

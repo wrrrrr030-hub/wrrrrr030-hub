@@ -31,16 +31,16 @@
 </p>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/project-link-reading.svg" alt="Open Reading Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="./project-link-source.svg" alt="Source" height="27"></a>&nbsp;<a href="./reading-lab-guide.md"><img src="./project-link-guide.svg" alt="Reading Lab Guide" height="27"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/3de31cc26690753d050da97bcbbfb7541a66fdc5/project-link-reading.svg" alt="Open Reading Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/3de31cc26690753d050da97bcbbfb7541a66fdc5/project-link-source.svg" alt="Source" height="27"></a>&nbsp;<a href="./reading-lab-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/3de31cc26690753d050da97bcbbfb7541a66fdc5/project-link-guide.svg" alt="Reading Lab Guide" height="27"></a>
   <img src="./profile-spacer.svg" width="22.2%" height="1" alt="">
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="./project-link-guide.svg" alt="Spellbook Guide" height="27"></a><img src="./profile-spacer.svg" width="1.8%" height="1" alt="">
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/3de31cc26690753d050da97bcbbfb7541a66fdc5/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/3de31cc26690753d050da97bcbbfb7541a66fdc5/project-link-guide.svg" alt="Spellbook Guide" height="27"></a><img src="./profile-spacer.svg" width="1.8%" height="1" alt="">
 </p>
 
 <h4 align="center">Other projects</h4>
 
 <p align="center">
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./other-project-writing.svg" width="48%" alt="IELTS Writing Lab — Academic Task 1 review"></a>&nbsp;
-  <img src="./other-project-listening.svg" width="42.7%" alt="IELTS Listening Lab — In development">
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/3de31cc26690753d050da97bcbbfb7541a66fdc5/other-project-writing.svg" width="48%" alt="IELTS Writing Lab — Academic Task 1 review"></a>&nbsp;
+  <img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/3de31cc26690753d050da97bcbbfb7541a66fdc5/other-project-listening.svg" width="42.7%" alt="IELTS Listening Lab — In development">
 </p>
 
 ---

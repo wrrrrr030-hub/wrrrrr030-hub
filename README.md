@@ -13,10 +13,10 @@
 <p align="center"><em>Always a work in progress.</em></p>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://img.shields.io/badge/READING_LAB-333333?style=flat-square" alt="Reading Lab" height="24"></a>&nbsp;
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://img.shields.io/badge/SPELLBOOK-333333?style=flat-square" alt="Spellbook" height="24"></a>&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://img.shields.io/badge/WRITING_LAB-333333?style=flat-square" alt="Writing Lab" height="24"></a>&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="https://img.shields.io/badge/FEEDBACK-333333?style=flat-square" alt="Feedback" height="24"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Reading Lab</a> &nbsp; | &nbsp;
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/">Spellbook</a> &nbsp; | &nbsp;
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab">Writing Lab</a> &nbsp; | &nbsp;
+  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues">Feedback</a>
 </p>
 
 <p align="center">
@@ -33,13 +33,14 @@
 </p>
 
 <p align="center">
-  <strong>Reading Lab</strong> &nbsp;·&nbsp; <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Live app</a> &nbsp;/&nbsp; <a href="https://github.com/wrrrrr030-hub/ielts-reading-lab">Source</a> &nbsp;/&nbsp; <a href="./reading-lab-guide.md">Guide</a><br>
-  <strong>Spellbook</strong> &nbsp;·&nbsp; <a href="https://visionary-kangaroo-3617bf.netlify.app/">Live beta</a> &nbsp;/&nbsp; <a href="./spellbook-guide.md">Guide</a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Reading Lab</a> · <a href="https://github.com/wrrrrr030-hub/ielts-reading-lab">Source</a> · <a href="./reading-lab-guide.md">Guide</a>
+  &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/">Spellbook</a> · <a href="./spellbook-guide.md">Guide</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><strong>IELTS Writing Lab</strong></a> &nbsp;·&nbsp; <sub>Academic Task 1 review</sub><br>
-  <strong>IELTS Listening Lab</strong> &nbsp;·&nbsp; <sub>In development</sub>
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab">IELTS Writing Lab</a> — Academic Task 1 review<br>
+  IELTS Listening Lab — <em>In development</em>
 </p>
 
 ---

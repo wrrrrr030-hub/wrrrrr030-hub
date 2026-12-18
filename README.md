@@ -20,49 +20,26 @@
 </p>
 
 <p align="center">
-  Creating things I wish existed.<br>
-  用技术与设计，让学习更简单、更有趣。
+  Creating things I wish existed.
 </p>
 
 ---
 
-<p align="center"><strong>Selected Works</strong></p>
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>IELTS Reading Lab</strong><br><br>
-      <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">
-        <img src="./reading-lab-cover.png" width="100%" alt="IELTS Reading Lab 产品示意">
-      </a><br>
-      Bilingual reading &amp; learning analytics.<br>
-      双语阅读 · 错题诊断 · 批注高亮 · 学习分析<br><br>
-      <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Live app</a>
-      · <a href="https://github.com/wrrrrr030-hub/ielts-reading-lab">Source</a>
-      · <a href="./reading-lab-guide.md">Guide</a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>IELTS Spellbook</strong><br><br>
-      <a href="https://visionary-kangaroo-3617bf.netlify.app/">
-        <img src="./spellbook-cover.png" width="89%" alt="IELTS Spellbook 产品示意">
-      </a><br>
-      Vocabulary, spelling &amp; progress tracking.<br>
-      个人词库 · 听音拼写 · 错误分析 · 学习进度<br><br>
-      <a href="https://visionary-kangaroo-3617bf.netlify.app/">Live beta</a>
-      · <a href="./spellbook-guide.md">Guide</a>
-    </td>
-  </tr>
-</table>
+<h3 align="center">Selected Works</h3>
 
 <p align="center">
-  <strong>IELTS Writing Lab</strong><br>
-  A local-first workspace for IELTS Academic Task 1 writing review.<br>
-  雅思学术类小作文复盘 · 本地优先<br>
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab">Repository</a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./reading-lab-cover.png" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./spellbook-cover.png" width="42.7%" alt="IELTS Spellbook — vocabulary and spelling practice"></a>
 </p>
 
 <p align="center">
-  <em>In progress — IELTS Listening Lab</em>
+  <strong>Reading Lab</strong> &nbsp;·&nbsp; <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Live app</a> &nbsp;/&nbsp; <a href="https://github.com/wrrrrr030-hub/ielts-reading-lab">Source</a> &nbsp;/&nbsp; <a href="./reading-lab-guide.md">Guide</a><br>
+  <strong>Spellbook</strong> &nbsp;·&nbsp; <a href="https://visionary-kangaroo-3617bf.netlify.app/">Live beta</a> &nbsp;/&nbsp; <a href="./spellbook-guide.md">Guide</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><strong>IELTS Writing Lab</strong></a> &nbsp;·&nbsp; <sub>Academic Task 1 review</sub><br>
+  <strong>IELTS Listening Lab</strong> &nbsp;·&nbsp; <sub>In development</sub>
 </p>
 
 ---

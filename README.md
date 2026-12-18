@@ -1,42 +1,32 @@
 <p align="center">
-  <img src="./vera-sunset-banner.webp" alt="Sunset at sea with a silhouette aboard a sailboat" width="100%">
+  <img src="./vera-sunset-wide.webp" alt="Sunset at sea with a silhouette aboard a sailboat" width="100%">
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./vera-signature-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./vera-signature-light.png">
-    <img src="./vera-signature-light.png" width="310" alt="Vera Wan">
+    <img src="./vera-signature-light.png" width="280" alt="Vera Wan">
   </picture>
 </p>
 
+<p align="center"><em>Always a work in progress.</em></p>
+
 <p align="center">
-  <em>Learning · Creating · Building</em>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://img.shields.io/badge/READING_LAB-333333?style=flat-square" alt="Reading Lab" height="24"></a>&nbsp;
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://img.shields.io/badge/SPELLBOOK-333333?style=flat-square" alt="Spellbook" height="24"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://img.shields.io/badge/WRITING_LAB-333333?style=flat-square" alt="Writing Lab" height="24"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="https://img.shields.io/badge/FEEDBACK-333333?style=flat-square" alt="Feedback" height="24"></a>
 </p>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Reading Lab</a>
-  &nbsp;·&nbsp;
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/">Spellbook</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab">Writing Lab</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues">Feedback</a>
-</p>
-
-<p align="center">
-  Hi, I'm Vera. I build thoughtful digital tools for everyday learning.<br>
-  Exploring the intersection of language, technology and design.
-</p>
-
-<p align="center">
-  你好，我是 Vera。<br>
-  热爱学习、设计与创造，尝试用技术让学习变得更简单、更有趣。
+  Creating things I wish existed.<br>
+  用技术与设计，让学习更简单、更有趣。
 </p>
 
 ---
 
-<p align="center"><strong>Selected work</strong></p>
+<p align="center"><strong>Selected Works</strong></p>
 
 <table>
   <tr>
@@ -44,8 +34,8 @@
       <strong>IELTS Reading Lab</strong><br><br>
       <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">
         <img src="./reading-lab-cover.png" width="100%" alt="IELTS Reading Lab 产品示意">
-      </a><br><br>
-      Bilingual reading, error diagnosis &amp; learning analytics.<br>
+      </a><br>
+      Bilingual reading &amp; learning analytics.<br>
       双语阅读 · 错题诊断 · 批注高亮 · 学习分析<br><br>
       <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Live app</a>
       · <a href="https://github.com/wrrrrr030-hub/ielts-reading-lab">Source</a>
@@ -54,9 +44,9 @@
     <td width="50%" align="center" valign="top">
       <strong>IELTS Spellbook</strong><br><br>
       <a href="https://visionary-kangaroo-3617bf.netlify.app/">
-        <img src="./spellbook-cover.png" width="100%" alt="IELTS Spellbook 产品示意">
-      </a><br><br>
-      Vocabulary management, spelling practice &amp; progress tracking.<br>
+        <img src="./spellbook-cover.png" width="89%" alt="IELTS Spellbook 产品示意">
+      </a><br>
+      Vocabulary, spelling &amp; progress tracking.<br>
       个人词库 · 听音拼写 · 错误分析 · 学习进度<br><br>
       <a href="https://visionary-kangaroo-3617bf.netlify.app/">Live beta</a>
       · <a href="./spellbook-guide.md">Guide</a>
@@ -89,5 +79,5 @@ Reading Lab 数据保存在当前浏览器，请定期备份。Spellbook 数据�
 </details>
 
 <p align="center">
-  <em>Always a work in progress.</em>
+  <em>Designed &amp; built by Vera Wan.</em>
 </p>

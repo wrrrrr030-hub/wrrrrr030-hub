@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="356" height="74" viewBox="0 0 356 74">
-<style>.surface{fill:#F7F4F0;stroke:#DFD7CE}.title{fill:#413C38}.sub{fill:#73675D}.arrow{stroke:#817368}@media(prefers-color-scheme:dark){.surface{fill:#282421;stroke:#51473E}.title{fill:#F1EBE3}.sub{fill:#C2B4A6}.arrow{stroke:#C2B4A6}}</style>
-<rect class="surface" x=".5" y=".5" width="355" height="73" rx="8"/>
+<style>.g1{stop-color:#FAF8F5}.g2{stop-color:#EDE8E1}.title{fill:#413C38}.sub{fill:#73675D}.arrow{stroke:#817368}@media(prefers-color-scheme:dark){.g1{stop-color:#3A342F}.g2{stop-color:#292521}.title{fill:#F1EBE3}.sub{fill:#C2B4A6}.arrow{stroke:#C2B4A6}}</style>
+<defs><linearGradient id="frost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="g1" stop-opacity=".96"/><stop offset="1" class="g2" stop-opacity=".97"/></linearGradient></defs>
+<rect fill="url(#frost)" x=".5" y=".5" width="355" height="73" rx="16"/>
 <text class="title" x="178" y="29" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">IELTS Listening Lab</text>
 <text class="sub" x="178" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12">In development</text>
 

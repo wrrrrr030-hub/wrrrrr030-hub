@@ -6,11 +6,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./vera-signature-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./vera-signature-light.png">
+<p align="center"><em>Always a work in progress.</em></p>
+    
     <img src="./vera-signature-light.png" width="280" alt="Vera Wan">
   </picture>
 </p>
-
-<p align="center"><em>Always a work in progress.</em></p>
 
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/">Reading Lab</a> &nbsp; | &nbsp;

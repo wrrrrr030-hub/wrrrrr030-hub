@@ -30,8 +30,8 @@
 <h3 align="center">Selected Works</h3>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./reading-lab-cover.png" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
-  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/85a80dafa6432bc6e8fc62934f170ab6be62cd86/listening-lab-cover.svg" width="48%" alt="IELTS Listening Lab — AI-assisted listening review and practice"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./reading-lab-launch.webp" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./listening-lab-launch.webp" width="48%" alt="IELTS Listening Lab — AI-assisted listening review and practice"></a>
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./spellbook-cover.png" width="42.7%" alt="IELTS Spellbook — vocabulary and spelling practice"></a>
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./spellbook-launch.webp" width="48%" alt="IELTS Spellbook — vocabulary and spelling practice"></a>
 </p>
 
 <p align="center">

@@ -15,10 +15,10 @@
 <p align="center">Creating things I wish existed.</p>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/099e46dca6f6e5173e4de6ab9850af8f1aaf10b1/nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
-  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/ede91cfd512c0b97e2cd74e0a501a7e5544c8000/nav-listening.svg" alt="Listening Lab" height="34"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/nav-listening.svg" alt="Listening Lab" height="34"></a>
 </p>
 
 <p align="center">
@@ -43,8 +43,8 @@
 <h4 align="center">Other projects</h4>
 
 <p align="center">
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/other-project-writing.svg" width="48%" alt="IELTS Writing Lab — Academic Task 1 review"></a>&nbsp;
-  <img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/other-project-listening.svg" width="42.7%" alt="IELTS Listening Lab — In development">
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/other-project-writing.svg" width="45.35%" alt="IELTS Writing Lab — Academic Task 1 review"></a>&nbsp;
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/other-project-listening.svg" width="45.35%" alt="IELTS Listening Lab — Listening review · Live"></a>
 </p>
 
 ---

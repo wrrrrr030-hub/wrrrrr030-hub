@@ -31,20 +31,27 @@
 
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./reading-lab-cover.png" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/85a80dafa6432bc6e8fc62934f170ab6be62cd86/listening-lab-cover.svg" width="48%" alt="IELTS Listening Lab — AI-assisted listening review and practice"></a>
+</p>
+
+<p align="center">
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-reading.svg" alt="Open Reading Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-source.svg" alt="Reading Lab Source" height="27"></a>&nbsp;<a href="./reading-lab-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-guide.svg" alt="Reading Lab Guide" height="27"></a>
+  <img src="./profile-spacer.svg" width="20%" height="1" alt="">
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-reading.svg" alt="Open Listening Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-listening-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-source.svg" alt="Listening Lab Source" height="27"></a>&nbsp;<a href="./listening-lab-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-guide.svg" alt="Listening Lab Guide" height="27"></a>
+</p>
+
+<p align="center">
   <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./spellbook-cover.png" width="42.7%" alt="IELTS Spellbook — vocabulary and spelling practice"></a>
 </p>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-reading.svg" alt="Open Reading Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-source.svg" alt="Source" height="27"></a>&nbsp;<a href="./reading-lab-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-guide.svg" alt="Reading Lab Guide" height="27"></a>
-  <img src="./profile-spacer.svg" width="22.2%" height="1" alt="">
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-guide.svg" alt="Spellbook Guide" height="27"></a><img src="./profile-spacer.svg" width="1.8%" height="1" alt="">
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-guide.svg" alt="Spellbook Guide" height="27"></a>
 </p>
 
 <h4 align="center">Other projects</h4>
 
 <p align="center">
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/other-project-writing.svg" width="45.35%" alt="IELTS Writing Lab — Academic Task 1 review"></a>&nbsp;
-  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/other-project-listening.svg" width="45.35%" alt="IELTS Listening Lab — Listening review · Live"></a>
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/other-project-writing.svg" width="45.35%" alt="IELTS Writing Lab — Academic Task 1 review"></a>
 </p>
 
 ---
@@ -56,7 +63,7 @@
 
 首次使用建议先下载对应 JSON 示例体验。无需配置 API，外部 AI 服务的使用额度由其自身规则决定。示例为原创演示资料，非官方雅思真题。
 
-Reading Lab 数据保存在当前浏览器，请定期备份。Spellbook 数据与账号关联，已成功保存的记录支持云端同步。请勿在公开反馈中附上账号信息、私人学习数据或未经授权的原文。Spellbook 服务可用性受托管及数据库额度限制。
+Reading Lab 与 Listening Lab 数据保存在当前浏览器，请定期备份。Spellbook 数据与账号关联，已成功保存的记录支持云端同步。请勿在公开反馈中附上账号信息、私人学习数据或未经授权的原文。Spellbook 服务可用性受托管及数据库额度限制。
 
 </details>
 

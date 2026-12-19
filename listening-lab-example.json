@@ -1,0 +1,59 @@
+{
+  "format": "ielts-listening-lab.ai-review",
+  "version": 1,
+  "questions": [
+    {
+      "sourceBook": "Synthetic exercise",
+      "section": "p3",
+      "questionNo": "24",
+      "questionType": "单选",
+      "stem": "What was the main problem?",
+      "options": [
+        "A. Funding",
+        "B. Time"
+      ],
+      "myAnswer": "A",
+      "correctAnswer": "B",
+      "acceptedAnswers": [],
+      "wordLimit": "",
+      "diagramNote": "",
+      "transcriptExcerpt": "Funding wasn't an issue. We were running out of time.",
+      "answerSentence": "We were running out of time.",
+      "locatingWord": "running out of time",
+      "answerPosition": "",
+      "suggestedMainError": "干扰项挖坑",
+      "suggestedSubError": "同义替换未识别",
+      "reason": "原文否定资金问题；真实错因由用户确认。",
+      "structureNote": "先否定后指出真实问题。",
+      "note": "注意否定与转折",
+      "relations": [
+        {
+          "label": "时间不足",
+          "cue": "Time",
+          "audio": "running out of time",
+          "relationType": "短语",
+          "sentence": "We were running out of time.",
+          "tags": ""
+        }
+      ],
+      "traps": [
+        {
+          "category": "否定/转折",
+          "wrongEvidence": "Funding wasn't an issue.",
+          "rightEvidence": "We were running out of time.",
+          "reason": "资金被明确否定。"
+        }
+      ],
+      "sounds": [
+        {
+          "sentence": "We were running out of time.",
+          "fragment": "running out",
+          "phoneticType": "连读",
+          "note": "潜在，需重听验证"
+        }
+      ],
+      "uncertainties": []
+    }
+  ],
+  "unresolved": []
+}

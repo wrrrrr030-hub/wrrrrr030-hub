@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="887" viewBox="0 0 1774 887" role="img" aria-label="IELTS Listening Lab product overview">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#F8F9FD"/><stop offset="1" stop-color="#E1E7F6"/></linearGradient>
+ <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#CFDDF5"/><stop offset="1" stop-color="#DCE4F7"/></linearGradient>
+ <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#F9FAFE"/><stop offset="1" stop-color="#EDF0F8"/></linearGradient>
+ <linearGradient id="focus" x2="1" y2="0"><stop stop-color="#E6EAF7"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+ <filter id="shadow" x="-15%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#8394C5" flood-opacity=".26"/></filter>
+ <style>text{font-family:Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#17263F}.muted{fill:#69758D}.label{font-size:25px;fill:#26344D}.sub{font-size:16px;fill:#6D7890}.nav{font-size:19px;font-weight:600}.num{font-size:32px;font-weight:700}.feature{font-size:28px;font-weight:500}.brand{fill:#536BA6}</style>
+</defs>
+<rect width="1774" height="887" fill="url(#bg)"/>
+<path d="M 1774 0 H 1435 C 1056 70 1071 412 763 603 C 544 738 392 799 238 887 H 1774 Z" fill="url(#wave)"/>
+<path d="M0 851 Q460 847 753 649 T1774 250" fill="none" stroke="#E7EBF6" stroke-width="2" opacity=".6"/>
+<g transform="translate(89 88)" stroke="#122843" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 24v-2a25 25 0 0 1 50 0v2"/><rect x="2" y="22" width="11" height="22" rx="5"/><rect x="43" y="22" width="11" height="22" rx="5"/></g>
+<text x="180" y="118" font-size="31" font-weight="500" fill="#42516C">IELTS Learning Tools</text>
+<text x="84" y="263" font-size="83" font-style="italic" font-weight="800" fill="#121E34">IELTS</text>
+<text x="82" y="350" font-size="76" font-style="italic" font-weight="800" fill="#121E34">Listening Lab</text>
+<path d="M460 367 Q535 361 619 364" fill="none" stroke="#819BD7" stroke-width="9" stroke-linecap="round"/>
+<text x="89" y="430" font-size="30" font-weight="500">雅思听力错题复盘与训练工作台</text>
+<g transform="translate(89 490)">
+<g fill="#E1E9F9"><rect width="66" height="55" rx="14"/><rect y="68" width="66" height="55" rx="14"/><rect y="136" width="66" height="55" rx="14"/><rect y="204" width="66" height="55" rx="14"/></g>
+<g stroke="#4D69A9" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 27h33m-8-9 8 9-8 9M23 16h-7v22h7"/>
+<circle cx="33" cy="95" r="16"/><path d="m25 95 6 6 11-14"/>
+<path d="m14 158 19-9 19 9-19 10-19-10Zm0 11 19 10 19-10"/>
+<path d="M18 245v-10m10 10v-16m10 16v-24m10 24v-31"/>
+</g>
+<text class="feature" x="97" y="36">AI 辅助批量导入</text><text class="feature" x="97" y="104">五步错题复盘与原文定位</text><text class="feature" x="97" y="172">同义替换、干扰项与语音卡点</text><text class="feature" x="97" y="240">间隔复测与能力分析</text>
+</g>
+<g transform="translate(667 144)">
+<rect width="1036" height="608" rx="32" fill="white" filter="url(#shadow)"/>
+<rect x="10" y="10" width="1016" height="588" rx="24" fill="url(#panel)" stroke="#E9EEF9" stroke-width="2"/>
+<path d="M10 89H1026" stroke="#E2E7F2"/>
+<rect x="10" y="89" width="229" height="509" rx="0" fill="#FAFBFD"/>
+<path d="M240 89V598" stroke="#E5E9F3"/>
+<rect x="27" y="28" width="40" height="40" rx="11" fill="#596DA8"/>
+<g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M38 47h2m5-8v16m6-21v26m6-21v16"/></g>
+<text x="80" y="44" font-size="21" font-weight="700">Listening Lab.</text><text x="80" y="64" font-size="11" letter-spacing="1.3" class="muted">IELTS · STUDY STUDIO</text>
+<text x="265" y="53" font-size="16" class="muted">Listening Lab / 今日学习</text>
+<rect x="831" y="29" width="167" height="42" rx="8" fill="#566A9F"/><text x="914" y="56" font-size="17" text-anchor="middle" fill="#FFFFFF" style="fill:#fff;font-weight:600">＋ 导入错题</text>
+<text x="31" y="117" font-size="12" class="muted">学习工作台</text>
+<rect x="25" y="131" width="198" height="42" rx="9" fill="#E7EAF7"/>
+<g class="nav"><text x="44" y="158" class="brand">▦　今日学习</text><text x="44" y="202">▤　错题复盘</text><text x="44" y="280">⇄　同义替换</text><text x="44" y="324">◇　干扰项研究</text><text x="44" y="368">◉　语音精听</text><text x="44" y="446">↻　训练中心</text><text x="44" y="490">▥　能力分析</text><text x="44" y="553">⚙　设置与数据</text></g>
+<text x="31" y="246" font-size="12" class="muted">知识资产</text><text x="31" y="412" font-size="12" class="muted">学习训练</text><text x="31" y="524" font-size="12" class="muted">系统管理</text>
+<text x="266" y="130" font-size="29" font-weight="700">今日学习</text><text x="266" y="153" class="sub">专注于下一次进步</text>
+<g>
+<rect x="266" y="172" width="175" height="99" rx="13" fill="#fff"/><rect x="451" y="172" width="175" height="99" rx="13" fill="#fff"/><rect x="636" y="172" width="175" height="99" rx="13" fill="#fff"/><rect x="821" y="172" width="175" height="99" rx="13" fill="#fff"/>
+<text x="283" y="200" font-size="16" class="muted">待复盘</text><text x="468" y="200" font-size="16" class="muted">今日到期</text><text x="653" y="200" font-size="16" class="muted">今日已练</text><text x="838" y="200" font-size="16" class="muted">知识资产</text>
+<text x="283" y="241" class="num">0</text><text x="468" y="241" class="num">0</text><text x="653" y="241" class="num">0</text><text x="838" y="241" class="num">0</text>
+</g>
+<rect x="266" y="289" width="435" height="163" rx="14" fill="url(#focus)"/>
+<text x="286" y="320" font-size="13" letter-spacing="1.4" fill="#536BA6">DAILY FOCUS</text>
+<text x="286" y="354" font-size="24" font-weight="700">从一道错题开始</text>
+<text x="286" y="383" font-size="14" class="muted">导入 AI 整理的复盘材料，沉淀知识。</text>
+<rect x="286" y="401" width="161" height="35" rx="8" fill="#566A9F"/><text x="366" y="424" text-anchor="middle" font-size="14" style="fill:white;font-weight:600">导入第一道错题 →</text>
+<circle cx="644" cy="370" r="35" fill="none" stroke="#8293BB" stroke-width="1.4"/><g stroke="#6077B0" stroke-width="4" stroke-linecap="round"><path d="M621 370h3m8-10v20m8-31v42m8-31v20m8-13v6m8-3h3"/></g>
+<rect x="716" y="289" width="280" height="163" rx="14" fill="#fff"/>
+<text x="734" y="320" font-size="20" font-weight="700">知识沉淀</text>
+<text x="735" y="355" font-size="16" class="brand">⇄　同义替换</text><text x="971" y="355" font-size="16" text-anchor="end">0</text>
+<text x="735" y="391" font-size="16" class="brand">◇　干扰项案例</text><text x="971" y="391" font-size="16" text-anchor="end">0</text>
+<text x="735" y="427" font-size="16" class="brand">◉　语音卡点</text><text x="971" y="427" font-size="16" text-anchor="end">0</text>
+<rect x="266" y="468" width="730" height="104" rx="14" fill="#fff"/>
+<text x="286" y="499" font-size="20" font-weight="700">五步复盘</text>
+<g font-size="16" font-weight="600" text-anchor="middle"><rect x="286" y="517" width="130" height="37" rx="8" fill="#E5EAF7"/><text x="351" y="541" class="brand">1　归因</text><rect x="426" y="517" width="130" height="37" rx="8" fill="#F1F3F8"/><text x="491" y="541">2　定点精听</text><rect x="566" y="517" width="130" height="37" rx="8" fill="#F1F3F8"/><text x="631" y="541">3　拆解</text><rect x="706" y="517" width="130" height="37" rx="8" fill="#F1F3F8"/><text x="771" y="541">4　跟读</text><rect x="846" y="517" width="130" height="37" rx="8" fill="#F1F3F8"/><text x="911" y="541">5　沉淀</text></g>
+</g>
+<text x="1695" y="792" text-anchor="end" font-size="16" fill="#64728E">界面示意 · 空白学习库 · V2.1</text>
+</svg>

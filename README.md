@@ -16,9 +16,9 @@
 
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/ui/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/ui/nav-listening.svg" alt="Listening Lab" height="34"></a>&nbsp;
   <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/ui/nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./assets/ui/nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
-  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/ui/nav-listening.svg" alt="Listening Lab" height="34"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-writing-lab/"><img src="./assets/ui/nav-writing.svg" alt="Writing Lab" height="34"></a>
 </p>
 
 <p align="center">
@@ -41,17 +41,14 @@
 </p>
 
 <p align="center">
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/covers/spellbook-launch.webp" width="48%" alt="IELTS Spellbook — vocabulary and spelling practice"></a>
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/covers/spellbook-launch.webp" width="48%" alt="IELTS Spellbook — vocabulary and spelling practice"></a>&nbsp;
+  <a href="https://wrrrrr030-hub.github.io/ielts-writing-lab/"><img src="./assets/covers/writing-lab-launch.webp" width="48%" alt="IELTS Writing Lab — compare Academic Task 1 drafts, review feedback and collect useful expressions"></a>
 </p>
 
 <p align="center">
   <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/ui/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="./assets/ui/project-link-guide.svg" alt="Spellbook Guide" height="27"></a>
-</p>
-
-<h4 align="center">Other projects</h4>
-
-<p align="center">
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./assets/ui/other-project-writing.svg" width="45.35%" alt="IELTS Writing Lab — Academic Task 1 review"></a>
+  <img src="./assets/ui/profile-spacer.svg" width="26%" height="1" alt="">
+  <a href="https://wrrrrr030-hub.github.io/ielts-writing-lab/"><img src="./assets/ui/project-link-reading.svg" alt="Open Writing Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./assets/ui/project-link-source.svg" alt="Writing Lab Source" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-writing-lab#quick-start--快速上手"><img src="./assets/ui/project-link-guide.svg" alt="Writing Lab Guide" height="27"></a>
 </p>
 
 ---
@@ -63,7 +60,7 @@
 
 首次使用建议先下载对应 JSON 示例体验。无需配置 API，外部 AI 服务的使用额度由其自身规则决定。示例为原创演示资料，非官方雅思真题。
 
-Reading Lab 与 Listening Lab 数据保存在当前浏览器，请定期备份。Spellbook 数据与账号关联，已成功保存的记录支持云端同步。请勿在公开反馈中附上账号信息、私人学习数据或未经授权的原文。Spellbook 服务可用性受托管及数据库额度限制。
+Reading Lab、Listening Lab 和 Writing Lab 的数据保存在当前浏览器，请定期导出备份。Spellbook 数据与账号关联，已成功保存的记录支持云端同步。请勿在公开反馈中附上账号信息、私人学习数据或未经授权的原文。Spellbook 服务可用性受托管及数据库额度限制。
 
 </details>
 

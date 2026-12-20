@@ -1,32 +1,66 @@
-# IELTS Spellbook · 使用指南
+# IELTS Spellbook 使用指南
 
-词汇管理与拼写训练 | 适用 V8.8.1
+[打开 Spellbook ↗](https://visionary-kangaroo-3617bf.netlify.app/) · [下载示例 JSON](https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/main/spellbook-example.json) · [AI 整理指令](./spellbook-prompt.txt) · [返回主页](./README.md)
 
-**[在线使用](https://visionary-kangaroo-3617bf.netlify.app/)** · [返回产品主页](./README.md)
+登录后，先把单词加入词库，再选一组词练习。已有词库的用户可以直接跳到 [自测复习](#practice)。
 
-公开测试版，需注册或登录个人账号；服务可用性受平台额度影响。
+> 以下截图来自本地 V8.8.2 界面，使用公开示例词演示。在线测试版的按钮位置可能略有不同。
 
-## 01 / 第一次使用
+## 01　把单词加入词库
 
-注册或登录自己的账号。如系统要求邮箱验证，请完成验证。打开「词库」，找到批量录入区的 **JSON 笔记导入**。下载 [原创示例 JSON（原始文件）](https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/main/spellbook-example.json)（若浏览器打开文本而非自动下载，按 Command+S / Ctrl+S 保存为 .json；也可使用下方 GitHub 文件页的下载按钮）。点击「选择 JSON 文件」，检查预览后点击「确认并批量保存」。示例四个普通单词不会被标记为真实错拼。若已有同名单词可能合并，建议使用测试账号体验。
+打开 **词库 → ＋ 新增单词**。如果页面已经展开「批量添加单词」，直接选择适合你的方式。
 
-## 02 / 用 ChatGPT 或豆包建立词库
+| 手头的材料 | 怎么操作 |
+| --- | --- |
+| 几个生词 | 在「正确单词」列逐行输入，补上 Part 和释义。 |
+| Excel 词表 | 复制单元格区域，在第一行「正确单词」处粘贴。列顺序为正确单词、错误拼法、中文释义、易错备注、Part、题目来源。 |
+| 手写笔记或听写截图 | 用 [AI 整理步骤](#notes) 生成 JSON，再按下方步骤导入。 |
+| 已有 JSON 笔记 | 找到「JSON 笔记导入」，点击 **选择 JSON 文件**。 |
 
-1. 准备单词表、手写笔记或听写错词截图；尽量提供正确单词、实际错拼、Part 和题目来源。
-2. 上传 [JSON 示例（原始文件）](https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/main/spellbook-example.json)，复制 下方代码块中的完整 AI 词汇整理指令，再提交自己的词汇材料。
-3. 核对 AI 生成的正确拼写、中文释义、来源、Part 与实际错拼。普通生词不能计为错误；不确定的信息留空或标记待核验。
-4. 保存 UTF-8 `.json`。若 AI 不支持附件，复制纯 JSON 到纯文本编辑器保存，检查扩展名不是 `.json.txt`，不要复制代码围栏。
+### 用 4 个示例词试一次
 
+打开 [示例文件](./spellbook-example.json)，点击 GitHub 右上角的下载图标。选择下载的文件后，表格里会出现 appointment、library、research 和 environment。
 
-### AI 工具包 · 一次准备
+![JSON 导入后的预览表格，四个示例词分别对应 P1 到 P4，本次错词均未勾选](./assets/spellbook/import.jpg)
 
-**[获取 JSON 示例](https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/main/spellbook-example.json)** · [获取 TXT 指令](https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/main/spellbook-prompt.txt)
+**此时还没有保存。** 如果只想看效果，到这一步就可以停下。已有同名单词可能合并，建议用测试账号体验完整流程。
 
-若链接打开纯文本而非自动下载，可使用浏览器保存功能，或进入 [JSON 文件页](https://github.com/wrrrrr030-hub/wrrrrr030-hub/blob/main/spellbook-example.json) / [TXT 文件页](https://github.com/wrrrrr030-hub/wrrrrr030-hub/blob/main/spellbook-prompt.txt)，点击右上角下载图标。保留原文件扩展名。
+1. 核对每行的释义、来源和 Part。若多行属于同一个 Part，可先设默认值，再逐行调整例外。
+2. 只给确实拼错的词勾选「本次错词」。示例中的四个词都保持未勾选。
+3. 滚动到表格下方，核对预计新增和合并的数量，点击 **确认并批量保存**。刷新词库，搜索 `appointment` 检查保存结果。
 
-### 完整 AI 指令
+<a id="practice"></a>
 
-点击下方代码块右上角的复制图标（或手动全选复制），与示例 JSON、个人学习材料一起发送给 AI。
+## 02　开始第一次自测
+
+打开 **自测复习**。刚导入的词可能还没到复习日期，第一次可选 **全部词库**。只想练某一部分时，选对应的 P1–P4。多个来源会合并去重。
+
+![选择全部词库后，右侧当前复习队列显示四个单词](./assets/spellbook/quiz.jpg)
+
+看右侧 **当前复习队列**。确认数量、出题顺序和本轮题量，再点 **开始复习**。
+
+## 03　答题并回看错拼
+
+下图是释义题。看到「研究」时，在输入框键入 `research`，点击 **提交答案**。如果想练听写，可从 **总览 → 开始今日听音拼写** 进入。
+
+![释义测试显示中文提示“研究”，下方可输入英文、提交答案或跳过](./assets/spellbook/answer.jpg)
+
+点击 **结束并查看报告**，对照自己的答案和正确拼写。下次练习时，按需要选择入口。
+
+| 想做什么 | 在哪里找 |
+| --- | --- |
+| 找回上次练习的报告 | 学习记录 |
+| 找出反复拼错的词 | 拼写分析 |
+| 集中重练错词 | 自测复习 → 历史错词，或进入深度复盘 |
+
+<a id="notes"></a>
+
+## 04　用 ChatGPT 或豆包整理自己的笔记
+
+上传 [示例 JSON](./spellbook-example.json) 和去除个人信息的笔记，粘贴 [完整指令](./spellbook-prompt.txt)。拿到文件后，先核对正确拼写与实际错拼，再回到词库导入。若 AI 只返回文本，复制纯 JSON，用 UTF-8 保存为 `.json`，去掉代码围栏。
+
+<details>
+<summary>展开并复制完整 AI 指令</summary>
 
 ```text
 IELTS Spellbook V8.8.1｜AI 词汇整理指令
@@ -42,25 +76,15 @@ IELTS Spellbook V8.8.1｜AI 词汇整理指令
 输出有效 JSON，无代码围栏、注释、尾逗号、账号信息或数据库字段。不生成历史练习次数、掌握状态、密码或用户 ID。支持附件时生成 spellbook-import.json，否则仅输出纯 JSON 文本供我保存为 UTF-8 .json。
 ```
 
-## 03 / 导入个人词汇
-
-在「词库」的批量录入区域，找到 **JSON 笔记导入 → 选择 JSON 文件**，而不是数据管理中的普通备份导入。两种 JSON 格式不同。
-
-导入后先核对表格中的单词、释义、来源、Part 和「本次错词」状态。未知 Part 需要手动选择；只对真实错拼勾选本次错词。检查预计新增词、合并词和新增错误次数，再点击 **确认并批量保存**。文件限 2MB、1–1000 条，表格总行数也不得超过 1000。大批量资料请分批。
-
-## 04 / 日常学习闭环
-
-- 学习总览：查看词库、累计错误及今日复习任务。
-- 词库与收藏夹：搜索、管理词汇，打开单词详情查看来源及备注。
-- 听音拼写：从总览开始今日听音拼写，根据实际结果复习。
-- 自测复习与深度复盘：选择薄弱词汇，检查拼写错误。
-- 学习记录与拼写分析：追踪练习情况与掌握证据，不能把单次正确当作稳定掌握。
+</details>
 
 ## 05 / 账号同步与隐私
 
 使用同一账号在不同设备登录，已成功写入云端的记录可以同步；保存后刷新核对。不要共享账号密码。数据管理中的导出功能可用于额外保存词库，但不能默认其包含全部学习历史；不要把笔记导入模板当成完整备份。请勿公开含有用户 ID 或私人数据的备份。外部 AI 的材料上传遵循相应平台的隐私设置。
 
-## FAQ
+## 常见问题
+
+**文件有多大限制？** 每份最多 2 MB，包含 1–1000 条记录。表格已有的行也计入 1000 行上限。请分批导入，并使用词库中的「JSON 笔记导入」。备份文件的格式不同。
 
 **导入失败？** 检查 schema 为 spellbook.words.v2、words 非空、Part 范围 P1–P4、布尔字段为 true/false、文件大小限制及 UTF-8 格式。
 

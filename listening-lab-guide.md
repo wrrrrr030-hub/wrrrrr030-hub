@@ -6,7 +6,7 @@
 
 免费使用，无需注册或安装；外部 AI 负责整理材料，网站负责复盘、知识沉淀、间隔训练和本地数据管理。无需配置 API。
 
-<p align="center"><a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./listening-lab-cover.svg" alt="IELTS Listening Lab 工作台界面示意" width="100%"></a></p>
+<p align="center"><a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/covers/listening-lab-cover.svg" alt="IELTS Listening Lab 工作台界面示意" width="100%"></a></p>
 
 ## 01 / 先体验，再导入自己的资料
 

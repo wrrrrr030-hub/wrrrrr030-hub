@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="74" viewBox="0 0 400 74">
-<style>.g1{stop-color:#FAF8F5}.g2{stop-color:#EDE8E1}.title{fill:#413C38}.sub{fill:#73675D}.arrow{stroke:#817368}@media(prefers-color-scheme:dark){.g1{stop-color:#C4BEB6}.g2{stop-color:#A59B90}.title{fill:#292520}.sub{fill:#3D352D}.arrow{stroke:#463C32}}</style>
-<defs><linearGradient id="frost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="g1" stop-opacity=".96"/><stop offset="1" class="g2" stop-opacity=".97"/></linearGradient></defs>
-<rect fill="url(#frost)" x=".5" y=".5" width="399" height="73" rx="16"/>
-<text class="title" x="200" y="29" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">IELTS Listening Lab</text>
-<text class="sub" x="200" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12">Listening review · Live</text>
-<path class="arrow" d="M 374 29 l 7 -7 m -7 0 h 7 v 7" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>

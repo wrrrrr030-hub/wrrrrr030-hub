@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="./vera-sunset-wide.webp" alt="Sunset at sea with a silhouette aboard a sailboat" width="100%">
+  <img src="./assets/profile/vera-sunset-wide.webp" alt="Sunset at sea with a silhouette aboard a sailboat" width="100%">
 </p>
 
 <p align="right"><em>Always a work in progress.</em></p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./vera-signature-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./vera-signature-light.png">
-    <img src="./vera-signature-light.png" width="280" alt="Vera Wan">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/vera-signature-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/vera-signature-light.png">
+    <img src="./assets/profile/vera-signature-light.png" width="280" alt="Vera Wan">
   </picture>
 </p>
 
 <p align="center">Creating things I wish existed.</p>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
-  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/77c0a26d2ceb7bf6a6cf516bcbc219131181631f/nav-listening.svg" alt="Listening Lab" height="34"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/ui/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/ui/nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./assets/ui/nav-writing.svg" alt="Writing Lab" height="34"></a>&nbsp;
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/ui/nav-listening.svg" alt="Listening Lab" height="34"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/07aa340dd663f686e08880b436690f7f5156a405/nav-feedback-centered.svg" alt="Feedback" height="34"></a>
+  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="./assets/ui/nav-feedback-centered.svg" alt="Feedback" height="34"></a>
 </p>
 
 ---
@@ -30,28 +30,28 @@
 <h3 align="center">Selected Works</h3>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./reading-lab-launch.webp" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
-  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./listening-lab-launch.webp" width="48%" alt="IELTS Listening Lab — AI-assisted listening review and practice"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/covers/reading-lab-launch.webp" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/covers/listening-lab-launch.webp" width="48%" alt="IELTS Listening Lab — AI-assisted listening review and practice"></a>
 </p>
 
 <p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-reading.svg" alt="Open Reading Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-source.svg" alt="Reading Lab Source" height="27"></a>&nbsp;<a href="./reading-lab-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-guide.svg" alt="Reading Lab Guide" height="27"></a>
-  <img src="./profile-spacer.svg" width="20%" height="1" alt="">
-  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-reading.svg" alt="Open Listening Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-listening-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-source.svg" alt="Listening Lab Source" height="27"></a>&nbsp;<a href="./listening-lab-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-guide.svg" alt="Listening Lab Guide" height="27"></a>
+  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/ui/project-link-reading.svg" alt="Open Reading Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="./assets/ui/project-link-source.svg" alt="Reading Lab Source" height="27"></a>&nbsp;<a href="./reading-lab-guide.md"><img src="./assets/ui/project-link-guide.svg" alt="Reading Lab Guide" height="27"></a>
+  <img src="./assets/ui/profile-spacer.svg" width="20%" height="1" alt="">
+  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/ui/project-link-reading.svg" alt="Open Listening Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-listening-lab"><img src="./assets/ui/project-link-source.svg" alt="Listening Lab Source" height="27"></a>&nbsp;<a href="./listening-lab-guide.md"><img src="./assets/ui/project-link-guide.svg" alt="Listening Lab Guide" height="27"></a>
 </p>
 
 <p align="center">
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./spellbook-launch.webp" width="48%" alt="IELTS Spellbook — vocabulary and spelling practice"></a>
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/covers/spellbook-launch.webp" width="48%" alt="IELTS Spellbook — vocabulary and spelling practice"></a>
 </p>
 
 <p align="center">
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/project-link-guide.svg" alt="Spellbook Guide" height="27"></a>
+  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/ui/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="./assets/ui/project-link-guide.svg" alt="Spellbook Guide" height="27"></a>
 </p>
 
 <h4 align="center">Other projects</h4>
 
 <p align="center">
-  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/6aa8efd810c4b258a9b61e274bf61cd1644d44ac/other-project-writing.svg" width="45.35%" alt="IELTS Writing Lab — Academic Task 1 review"></a>
+  <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./assets/ui/other-project-writing.svg" width="45.35%" alt="IELTS Writing Lab — Academic Task 1 review"></a>
 </p>
 
 ---

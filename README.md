@@ -29,10 +29,13 @@
 
 ---
 
-<h3 align="center">Selected Works · IELTS Learning Ecosystem</h3>
-<p align="center">Four independent tools, one learning philosophy: turn mistakes into evidence, reusable knowledge and purposeful practice.</p>
-<p align="center"><sub>Capture → Understand → Practice → Reflect</sub></p>
-<p align="center"><a href="./ielts-learning-ecosystem.md"><strong>Design case study &amp; real product screens</strong></a> &nbsp;·&nbsp; <a href="./docs/release-audit-2026-12-26.md">Verified release snapshot</a></p>
+<h3 align="center">Selected Works</h3>
+
+<p align="center"><strong>IELTS Learning Ecosystem</strong><br><sub>Four independent tools for evidence-led learning.</sub></p>
+<p align="center">
+  <a href="./ielts-learning-ecosystem.md"><img src="./assets/ui/project-link-case-study.svg" alt="Design case study" height="27"></a>&nbsp;
+  <a href="./docs/release-audit-2026-12-26.md"><img src="./assets/ui/project-link-release-audit.svg" alt="Release audit" height="27"></a>
+</p>
 
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/covers/reading-lab-launch.webp" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
@@ -57,8 +60,6 @@
 </p>
 
 ---
-
-<p align="center"><sub>Four independently deployed applications; they share a design philosophy, not a single account or database. External AI processing is optional and never automatic.</sub></p>
 
 <details>
 <summary>Quick Start &amp; Data Privacy · 快速上手与数据隐私</summary>

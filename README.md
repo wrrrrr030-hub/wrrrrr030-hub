@@ -38,6 +38,8 @@
   <a href="./docs/design-iterations.md"><img src="./assets/ui/project-link-process.svg" alt="Design process" height="27"></a>
 </p>
 
+<p align="center"><sub><a href="./docs/case-studies/listening-lab.md">Listening Lab case</a> · <a href="./docs/case-studies/writing-lab.md">Writing Lab case</a> · <a href="https://wrrrrr030-hub.github.io/wrrrrr030-hub/">Interactive English demo</a></sub></p>
+
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/covers/reading-lab-launch.webp" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
   <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/covers/listening-lab-launch.webp" width="48%" alt="IELTS Listening Lab — AI-assisted listening review and practice"></a>

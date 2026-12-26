@@ -54,6 +54,8 @@ Each product implements this loop differently. The applications do not automatic
 
 [Live application](https://wrrrrr030-hub.github.io/ielts-listening-lab/) · [Source](https://github.com/wrrrrr030-hub/ielts-listening-lab) · [Guide](./listening-lab-guide.md)
 
+[Detailed design case](./docs/case-studies/listening-lab.md) · [Interactive English demo](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#listening) (simulated, no study records)
+
 **Problem.** A correct answer is sometimes expressed through a change in wording or emotional polarity rather than the same keyword. Checking one answer sentence alone can hide how a speaker reaches it.
 
 **Interaction flow.** Import a full transcript archive → inspect ordered segments, information-flow nodes and logic signals → open the question's answer window → compare each option with quoted evidence and distractors → mark the actual error cause → optionally deepen the review and schedule targeted practice.
@@ -83,6 +85,8 @@ Each product implements this loop differently. The applications do not automatic
 ## Writing Lab — feedback into reusable knowledge
 
 [Live application](https://wrrrrr030-hub.github.io/ielts-writing-lab/) · [Source](https://github.com/wrrrrr030-hub/ielts-writing-lab) · [Quick start](https://github.com/wrrrrr030-hub/ielts-writing-lab#quick-start--快速上手)
+
+[Detailed design case](./docs/case-studies/writing-lab.md) · [Interactive English demo](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#writing) (simulated, no study records)
 
 **Problem.** An improved sample essay may address the immediate task without helping the writer choose structures and comparison logic for a different chart.
 

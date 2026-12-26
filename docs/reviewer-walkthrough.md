@@ -6,9 +6,11 @@
 
 A short, account-free reading guide through four independently deployed learning tools. The screenshots are real product interfaces, not speculative renders. The English commentary explains Chinese UI labels; the deployed applications remain oriented toward Chinese-speaking IELTS learners. No account creation, JSON upload or AI request is required to read this walkthrough.
 
+For a hands-on English experience without opening or importing into the live products, try the independent [Listening Lab simulation](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#listening) or [Writing Lab simulation](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#writing). These use fictional records and reset on refresh. The screenshots below remain actual product evidence.
+
 ## Listening Lab — locate the reason, not just the answer
 
-[Launch application](https://wrrrrr030-hub.github.io/ielts-listening-lab/) · [V3 release QA](https://github.com/wrrrrr030-hub/ielts-listening-lab/actions/runs/50773293077)
+[Launch application](https://wrrrrr030-hub.github.io/ielts-listening-lab/) · [V3 release QA](https://github.com/wrrrrr030-hub/ielts-listening-lab/actions/runs/50773293077) · [Detailed design case](./case-studies/listening-lab.md)
 
 ![V3 Follow the Flow actual desktop test screenshot](../assets/screenshots/listening-flow-ci-20261221.png)
 
@@ -25,7 +27,7 @@ Chinese labels: 信息流地图 = Information flow; 逐题联动 = Question link
 
 ## Writing Lab — compare, retrieve and reuse
 
-[Launch application](https://wrrrrr030-hub.github.io/ielts-writing-lab/) · [Release browser CI](https://github.com/wrrrrr030-hub/ielts-writing-lab/actions/runs/50731877455)
+[Launch application](https://wrrrrr030-hub.github.io/ielts-writing-lab/) · [Release browser CI](https://github.com/wrrrrr030-hub/ielts-writing-lab/actions/runs/50731877455) · [Detailed design case](./case-studies/writing-lab.md)
 
 ![Actual side-by-side original and revision comparison](../assets/screenshots/writing-comparison-ci-20261221.png)
 

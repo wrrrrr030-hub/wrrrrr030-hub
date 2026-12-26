@@ -1,0 +1,47 @@
+name: Reviewer demo
+on:
+  push:
+    branches: [main, qa/reviewer-demo-20261226]
+    paths:
+      - 'reviewer-demo/**'
+      - 'tests/reviewer-demo.cjs'
+      - '.github/workflows/reviewer-demo.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.52.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/reviewer-demo.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewer-demo-screenshots
+          path: demo-*.png
+          retention-days: 14
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: reviewer-demo
+      - uses: actions/deploy-pages@v4
+        id: deployment

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Two interactive English design walkthroughs for Vera Wan’s IELTS Learning Ecosystem. Fictional examples, no sign-in or data storage.">
+<title>Interaction studies — Vera Wan</title>
+<link rel="stylesheet" href="style.css">
+<script src="demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to walkthrough</a>
+<header class="top"><a class="wordmark" href="https://github.com/wrrrrr030-hub">Vera Wan <span> / </span> Selected works</a><nav aria-label="Walkthroughs"><a href="#listening" id="nav-listening" aria-current="page">Listening Lab</a><a href="#writing" id="nav-writing">Writing Lab</a></nav></header>
+<main id="workspace" tabindex="-1">
+<section class="intro"><p class="eyebrow">IELTS Learning Ecosystem · Interaction studies</p><h1>From evidence<br>to action.</h1><p>Explore two core learning interactions through short English simulations. All examples are fictional; no account, audio upload, AI service or saved learning record is involved.</p><div class="intro-links"><a id="case-link" href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/blob/main/docs/case-studies/listening-lab.md">Read design case ↗</a><a id="product-link" href="https://wrrrrr030-hub.github.io/ielts-listening-lab/">Open full product ↗</a></div></section>
+<section id="listening" class="project" aria-labelledby="listen-title">
+<div class="section-head"><div><p class="eyebrow">Listening Lab · Follow the Flow</p><h2 id="listen-title">Follow the evidence</h2><p>Trace why a partially correct answer missed an improvement. Open each option, then decide what to practise.</p></div><button class="quiet" id="reset-listen">Reset walkthrough</button></div>
+<div class="workspace listening-grid">
+<aside class="panel"><p class="label">Information flow</p><h3>Community library programme</h3><p class="small muted">Original demo · Part 3 · Q28</p><div class="stack" role="group" aria-label="Transcript segments">
+<button class="flow" data-segment="s1" aria-pressed="false"><span>01 / Context</span><strong>Initial uncertainty</strong><small>Volunteers are unsure.</small></button>
+<button class="flow" data-segment="s2" aria-pressed="true"><span>02 / Contrast</span><strong>A revised plan</strong><small>Shifts become easier.</small></button>
+<button class="flow" data-segment="s3" aria-pressed="false"><span>03 / Outcome</span><strong>Workshop attendance</strong><small>Visitors stay longer.</small></button>
+</div><div class="note"><strong>Design decision</strong><p>Preserve the full sequence rather than an isolated answer sentence.</p></div></aside>
+<div class="panel transcript"><p class="label">Answer window</p><h3>Transcript evidence</h3><p class="muted small">Select a flow node or an option to locate evidence.</p>
+<div class="segment" id="s1"><span>01 · Coordinator</span><p>At first, volunteers were unsure about the new timetable.</p></div>
+<div class="segment selected" id="s2"><span>02 · Coordinator</span><p><mark>However</mark>, the revised plan made shifts easier to arrange.</p><small>Contrast: initial uncertainty → improvement</small></div>
+<div class="segment" id="s3"><span>03 · Coordinator</span><p>More visitors now stay for the afternoon workshops.</p></div>
+<div class="evidence" id="option-evidence" aria-live="polite"><p class="label">Selected option A</p><p><strong>organise ↔ arrange</strong></p><p>“The revised plan made shifts easier to arrange” supports option A.</p></div>
+</div>
+<div class="panel"><p class="label">Question 28</p><h3>Which TWO improvements followed the timetable change?</h3><div class="answer-summary"><div><span>Your original answer</span><strong id="original-answer">A</strong></div><div><span>Reference answer</span><strong>A, B</strong></div></div>
+<div class="stack" role="group" aria-label="Option evidence"><button class="option" data-option="A" aria-pressed="true"><strong>A</strong><span>Volunteers can organise their shifts more easily.<small>Selected · Supported</small></span></button><button class="option" data-option="B" aria-pressed="false"><strong>B</strong><span>More visitors remain for afternoon activities.<small>Missed · Supported</small></span></button></div>
+<div class="rule"></div><p class="label">Your diagnosis</p><p class="small muted">Illustrative suggestion: paraphrase missed. Choose your own cause.</p>
+<div class="chips" role="group" aria-label="Error cause"><button data-cause="paraphrase" aria-pressed="false">Missed paraphrase</button><button data-cause="attention" aria-pressed="false">Lost attention</button><button data-cause="uncertain" aria-pressed="false">Not sure yet</button></div><p id="next-action" class="status" aria-live="polite">Choose a cause to see a targeted next action.</p>
+<details id="deep-review"><summary>Optional deeper review</summary><p>Read the source phrase, cover the option and explain the relationship in your own words. Real listening practice needs the original audio; none is included here.</p><label for="listen-note">Your reflection (optional)</label><textarea id="listen-note" rows="3" placeholder="What did you miss?"></textarea></details>
+</div></div>
+<div class="footer-note"><strong>What this illustrates</strong><p>Evidence appears before a self-selected diagnosis. The original answer stays visible; longer review is optional. The live product contains the complete bilingual archive, import and learning tools.</p></div>
+</section>
+<section id="writing" class="project" aria-labelledby="write-title" hidden>
+<div class="section-head"><div><p class="eyebrow">Writing Lab · Review &amp; Resource Library</p><h2 id="write-title">Turn feedback into knowledge</h2><p>Compare versions, retrieve an expression for its purpose, then try a self-written alternative.</p></div><button class="quiet" id="reset-write">Reset walkthrough</button></div>
+<div class="workspace write-grid">
+<aside class="panel"><p class="label">Original chart · Synthetic</p><h3>Sports programme share</h3><p class="small muted">Two periods · Percentage values</p><div role="img" aria-label="1997: 19 percent. 2007: 6 percent. A fall of 13 percentage points." class="chart"><div><span>1997</span><div class="bar-track"><i class="bar first"></i></div><strong>19%</strong></div><div><span>2007</span><div class="bar-track"><i class="bar second"></i></div><strong>6%</strong></div></div><div class="note"><strong>Check the units</strong><p>19% − 6% = 13 percentage points, not a 13% relative decrease.</p></div></aside>
+<div class="panel comparison"><p class="label">Review workspace</p><h3>Compare without overwriting</h3><div class="versions"><div class="version"><span>Independent original · Read-only</span><p id="original-draft">The share of sports decreased a lot from 19% to 6%.</p></div><div class="version suggested"><span>Illustrative suggestion · Not scored</span><p>The share of sports <mark>fell by 13 percentage points</mark>, from 19% to 6%.</p></div></div><button id="inspect-change" class="primary" aria-expanded="false" aria-controls="change-reason">Inspect the change</button><div id="change-reason" class="evidence" hidden><p class="label">Change rationale</p><p>Use a precise amount when both values are percentages. The original is not an error in meaning; the suggestion is more specific.</p><button id="find-expression" class="quiet">Find matching knowledge →</button></div></div>
+</div>
+<div class="workspace library-grid">
+<div class="panel"><p class="label">Resource library</p><h3>Writing purpose</h3><div class="stack" role="group" aria-label="Writing purpose"><button class="flow" data-category="all" aria-pressed="true"><strong>All expressions</strong></button><button class="flow" data-category="change" aria-pressed="false"><strong>Describe change</strong></button><button class="flow" data-category="compare" aria-pressed="false"><strong>Compare values</strong></button></div><label for="knowledge-search">Search expressions</label><input id="knowledge-search" type="search" placeholder="e.g. percentage points"></div>
+<div class="panel"><p class="label">Filtered results</p><h3>Choose an expression</h3><div id="results" class="stack" aria-label="Expression results"></div><p id="result-count" class="small muted" aria-live="polite"></p></div>
+<div class="panel"><p class="label">Context &amp; applicability</p><h3 id="knowledge-title">Percentage-point change</h3><div id="knowledge-detail" aria-live="polite"></div><button id="save-knowledge" class="primary">Keep in demo notebook</button><p id="saved-status" class="status" aria-live="polite">Nothing kept yet.</p></div>
+</div>
+<div class="panel rewrite"><div><p class="label">Independent rewrite</p><h3>Apply knowledge in your own words</h3><p class="muted small">Use the chart, not the suggestion as an answer key. Your original remains unchanged. No AI scoring.</p></div><div><label for="rewrite">A new version</label><textarea rows="3" id="rewrite" placeholder="Write your own sentence here…"></textarea><button id="compare-rewrite" class="primary">Compare my version</button><p id="rewrite-status" aria-live="polite" class="status"></p><div id="rewrite-result" class="versions" hidden><div class="version"><span>Original · Unchanged</span><p>The share of sports decreased a lot from 19% to 6%.</p></div><div class="version suggested"><span>Your independent revision · Not scored</span><p id="new-draft"></p></div></div></div></div>
+<div class="footer-note"><strong>What this illustrates</strong><p>Source, purpose and conditions stay attached to the expression. Retrieving a useful pattern does not replace the learner’s independent writing. The live product has a full archive and knowledge library.</p></div>
+</section>
+<footer><p>Designed by Vera Wan · English guided simulations, not the production apps.</p><a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/blob/main/ielts-learning-ecosystem.md">Explore the ecosystem ↗</a></footer>
+</main>
+</body>
+</html>

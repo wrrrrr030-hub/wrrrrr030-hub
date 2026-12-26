@@ -6,6 +6,8 @@ These retrospective design cases are grounded in personal-use feedback, dated re
 
 ## Listening Lab — from a required process to a flexible evidence space
 
+[Full design case and alternatives](./case-studies/listening-lab.md) · [Hands-on English interaction](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#listening)
+
 **Observation from personal use:** a review workflow that asks for multiple structured steps before moving on can be cumbersome when the real difficulty is identifying a semantic relationship in the transcript. A suggested cause is not necessarily the learner's actual mistake.
 
 | Earlier V2 interaction | V3 design response |
@@ -26,6 +28,8 @@ These retrospective design cases are grounded in personal-use feedback, dated re
 **Research question:** can learners locate and explain paraphrased evidence with fewer detours, without over-trusting a generated recommendation?
 
 ## Writing Lab — from collection to contextual retrieval
+
+[Full design case and alternatives](./case-studies/writing-lab.md) · [Hands-on English interaction](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#writing)
 
 **Observation from personal use:** collecting useful phrases is not enough if their purpose, source and conditions cannot be retrieved during the next writing task. Long or crowded layouts can interrupt the transition between searching and reading.
 

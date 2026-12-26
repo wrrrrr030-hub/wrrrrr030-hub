@@ -16,22 +16,12 @@
 
 <p align="center"><strong>Industrial Design · Human–Computer Interaction · Digital Products</strong><br><sub>Designing human-centred tools for understanding complex information and working with AI.</sub></p>
 
-<p align="center">
-  <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/ui/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
-  <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/ui/nav-listening.svg" alt="Listening Lab" height="34"></a>&nbsp;
-  <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/ui/nav-spellbook.svg" alt="Spellbook" height="34"></a>&nbsp;
-  <a href="https://wrrrrr030-hub.github.io/ielts-writing-lab/"><img src="./assets/ui/nav-writing.svg" alt="Writing Lab" height="34"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="./assets/ui/nav-feedback-centered.svg" alt="Feedback" height="34"></a>
-</p>
-
 ---
 
-<h3 align="center">Selected Works</h3>
+<h2 align="center">IELTS Learning Suite</h2>
 
-<p align="center"><strong>IELTS Learning Ecosystem</strong><br><sub>Four independent tools for evidence-led learning.</sub></p>
+<p align="center">Review reading and listening mistakes, compare writing drafts, and practise spelling.</p>
+
 <p align="center">
   <a href="./ielts-learning-ecosystem.md"><img src="./assets/ui/project-link-case-study.svg" alt="Design case study" height="27"></a>&nbsp;
   <a href="./docs/reviewer-walkthrough.md"><img src="./assets/ui/project-link-walkthrough.svg" alt="English product walkthrough" height="27"></a>&nbsp;
@@ -60,6 +50,10 @@
   <a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/ui/project-link-spellbook.svg" alt="Open Spellbook beta" height="27"></a>&nbsp;<a href="./spellbook-guide.md"><img src="./assets/ui/project-link-guide.svg" alt="Spellbook Guide" height="27"></a>
   <img src="./assets/ui/profile-spacer.svg" width="26%" height="1" alt="">
   <a href="https://wrrrrr030-hub.github.io/ielts-writing-lab/"><img src="./assets/ui/project-link-reading.svg" alt="Open Writing Lab" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./assets/ui/project-link-source.svg" alt="Writing Lab Source" height="27"></a>&nbsp;<a href="https://github.com/wrrrrr030-hub/ielts-writing-lab#quick-start--快速上手"><img src="./assets/ui/project-link-guide.svg" alt="Writing Lab Guide" height="27"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="./assets/ui/nav-feedback-centered.svg" alt="Feedback" height="34"></a>
 </p>
 
 ---

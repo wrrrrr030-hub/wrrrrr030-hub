@@ -22,7 +22,7 @@
 
 <p align="center">Four tools I built to turn missed questions, draft revisions and spelling mistakes into focused practice.</p>
 
-<p align="center"><strong><a href="#products"><img src="./assets/ui/action-explore-products.svg" alt="Explore Products" height="38"></a></strong>&nbsp; <a href="./ielts-learning-ecosystem.md"><img src="./assets/ui/action-design-case-study.svg" alt="Design Case Study" height="32"></a></p>
+<p align="center"><a href="#products"><img src="./assets/ui/action-explore-products.svg" alt="Explore Products" width="192" height="38" align="middle"></a>&nbsp;&nbsp; <a href="./ielts-learning-ecosystem.md"><img src="./assets/ui/action-design-case-study.svg" alt="Design Case Study" width="192" height="38" align="middle"></a></p>
 
 ## Products
 

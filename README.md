@@ -26,39 +26,39 @@
 
 ## Products
 
-New here? Open a **Guide** for a worked example, or **Launch App** to start practising.
+Select a cover to open the app. Each **Guide** includes a sample and a first exercise.
 
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<img src="./assets/covers/reading-lab-launch.webp" width="100%" alt="Reading Lab preview"><br>
+<a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/covers/reading-lab-launch.webp" width="100%" alt="Reading Lab preview"></a><br>
 <strong>Reading Lab</strong><br>
-Find the passage evidence behind a missed answer.<br><br>
-<strong><a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/ui/action-launch-app.svg" alt="Launch App" height="38"></a></strong><br>
-<a href="./reading-lab-guide.md"><img src="./assets/ui/action-guide.svg" alt="Guide" height="32"></a>&nbsp; <a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="./assets/ui/action-source.svg" alt="Source" height="32"></a>
+Check answers against the passage.<br><br>
+<a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/ui/action-launch-app.svg" alt="Launch Reading Lab" height="38"></a><br>
+<a href="./reading-lab-guide.md"><img src="./assets/ui/action-guide.svg" alt="Guide for Reading Lab" height="32"></a>&nbsp; <a href="https://github.com/wrrrrr030-hub/ielts-reading-lab"><img src="./assets/ui/action-source.svg" alt="Source for Reading Lab" height="32"></a>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="./assets/covers/listening-lab-launch.webp" width="100%" alt="Listening Lab preview"><br>
+<a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/covers/listening-lab-launch.webp" width="100%" alt="Listening Lab preview"></a><br>
 <strong>Listening Lab</strong><br>
-Trace the clues you missed in a transcript.<br><br>
-<strong><a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/ui/action-launch-app.svg" alt="Launch App" height="38"></a></strong><br>
-<a href="./listening-lab-guide.md"><img src="./assets/ui/action-guide.svg" alt="Guide" height="32"></a>&nbsp; <a href="https://github.com/wrrrrr030-hub/ielts-listening-lab"><img src="./assets/ui/action-source.svg" alt="Source" height="32"></a>
+Trace missed clues in the transcript.<br><br>
+<a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/ui/action-launch-app.svg" alt="Launch Listening Lab" height="38"></a><br>
+<a href="./listening-lab-guide.md"><img src="./assets/ui/action-guide.svg" alt="Guide for Listening Lab" height="32"></a>&nbsp; <a href="https://github.com/wrrrrr030-hub/ielts-listening-lab"><img src="./assets/ui/action-source.svg" alt="Source for Listening Lab" height="32"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<img src="./assets/covers/writing-lab-launch.webp" width="100%" alt="Writing Lab preview"><br>
+<a href="https://wrrrrr030-hub.github.io/ielts-writing-lab/"><img src="./assets/covers/writing-lab-launch.webp" width="100%" alt="Writing Lab preview"></a><br>
 <strong>Writing Lab</strong><br>
-Compare drafts and save useful expressions.<br><br>
-<strong><a href="https://wrrrrr030-hub.github.io/ielts-writing-lab/"><img src="./assets/ui/action-launch-app.svg" alt="Launch App" height="38"></a></strong><br>
-<a href="https://github.com/wrrrrr030-hub/ielts-writing-lab#quick-start--快速上手"><img src="./assets/ui/action-guide.svg" alt="Guide" height="32"></a>&nbsp; <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./assets/ui/action-source.svg" alt="Source" height="32"></a>
+Compare drafts and save phrases.<br><br>
+<a href="https://wrrrrr030-hub.github.io/ielts-writing-lab/"><img src="./assets/ui/action-launch-app.svg" alt="Launch Writing Lab" height="38"></a><br>
+<a href="./writing-lab-guide.md"><img src="./assets/ui/action-guide.svg" alt="Guide for Writing Lab" height="32"></a>&nbsp; <a href="https://github.com/wrrrrr030-hub/ielts-writing-lab"><img src="./assets/ui/action-source.svg" alt="Source for Writing Lab" height="32"></a>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="./assets/covers/spellbook-launch.webp" width="100%" alt="Spellbook · Beta preview"><br>
+<a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/covers/spellbook-launch.webp" width="100%" alt="Spellbook · Beta preview"></a><br>
 <strong>Spellbook · Beta</strong><br>
-Practise spelling words from your own list.<br><br>
-<strong><a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/ui/action-launch-app.svg" alt="Launch App" height="38"></a></strong><br>
-<a href="./spellbook-guide.md"><img src="./assets/ui/action-guide.svg" alt="Guide" height="32"></a>
+Practise spelling from your word list.<br><br>
+<a href="https://visionary-kangaroo-3617bf.netlify.app/"><img src="./assets/ui/action-launch-app.svg" alt="Launch Spellbook · Beta" height="38"></a><br>
+<a href="./spellbook-guide.md"><img src="./assets/ui/action-guide.svg" alt="Guide for Spellbook · Beta" height="32"></a>
 </td>
 </tr>
 </table>
@@ -78,14 +78,25 @@ Practise spelling words from your own list.<br><br>
 </tr>
 </table>
 
+<details>
+<summary>View the listening and writing interfaces · 查看真实界面</summary>
+
+<p><img src="./assets/screenshots/listening-flow-ci-20261221.png" width="48%" alt="Listening Lab transcript and evidence"> <img src="./assets/screenshots/writing-comparison-ci-20261221.png" width="48%" alt="Writing Lab draft comparison"></p>
+
+These screenshots show simulated exercises in the two apps.
+
+</details>
+
 ## Resources & Support
 
-**Quick start · 快速上手**  
-Choose a Guide above and try its sample data before importing your own work.
+<details>
+<summary><strong>Quick start · 第一次使用</strong></summary>
 
-准备学习材料 → 打开对应使用指南 → 使用网站当前 AI 指令与示例 JSON → 核对并导入生成的文件。也可使用手动入口；Listening Lab V3 支持 v2 整篇档案协议，并兼容 v1。
+1. **选工具**　点击封面或 Launch App 打开网站。点击 Guide 查看中文步骤和示例文件。
+2. **先试用**　听力和写作可先试[听力演示](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#listening)或[写作演示](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#writing)，刷新即重置。阅读和拼写请按指南在预览阶段停下，避免把示例存进自己的记录。
+3. **换成自己的材料**　按对应指南准备文件，核对预览后再保存。四款工具的示例文件不能混用。使用外部 AI 时无需在网站配置 API，服务额度由提供方决定。
 
-首次使用建议先下载对应 JSON 示例体验。无需配置 API，外部 AI 服务的使用额度由其自身规则决定。示例为原创演示资料，非官方雅思真题。
+</details>
 
 <details>
 <summary>Data storage &amp; privacy · 数据保存与隐私</summary>
@@ -96,7 +107,7 @@ Reading Lab、Listening Lab 和 Writing Lab 的数据保存在当前浏览器，
 
 <a href="https://github.com/wrrrrr030-hub/wrrrrr030-hub/issues"><img src="./assets/ui/action-send-feedback.svg" alt="Send Feedback — report a problem or suggest a feature" height="32"></a>
 
-Please keep personal data out of public issues.
+Include the app name and what went wrong. Leave private study records out of public issues.
 
 ---
 

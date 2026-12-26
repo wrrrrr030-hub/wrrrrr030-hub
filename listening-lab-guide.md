@@ -8,11 +8,13 @@
 
 ## 01 / 先体验
 
-- [V3 原创示例 JSON](./listening-lab-example-v2.json)（虚构社区图书馆对话，无实际考试成绩或真实音频）
-- [V3 AI 复盘指令 TXT](./listening-lab-prompt-v2.txt)（规则来自已核查的 V3 网站源代码生成器，示例替换为原创社区图书馆数据；优先使用当前网站生成的提示词）
-- [v1 旧版示例](./listening-lab-example.json) · [v1 旧版指令](./listening-lab-prompt.txt)（仅作兼容参考，不含完整听力档案信息流）
+[免导入演示](https://wrrrrr030-hub.github.io/wrrrrr030-hub/#listening)使用模拟记录，刷新即重置。想在实际网站查看逐题证据，按下面三步操作。
 
-进入网站右上角「＋ 导入错题」→「导入 JSON 文件」，选择或粘贴示例，点击「校验并预览」。展开完整原文与「查看分析与证据」即可体验导入预览；**仅预览无需导入学习记录**。若在独立测试环境内确认导入，进入 Follow the Flow 逐题页面。
+1. 打开 [听力示例 JSON](./listening-lab-example-v2.json)，点击下载图标，也可以复制完整 JSON。
+2. 在 Listening Lab 右上角选择 **＋ 导入错题 → 导入 JSON 文件**，选择文件或粘贴内容，点击 **校验并预览**。
+3. 确认标题为 **Community library programme · Demo**，展开 **查看分析与证据**，找到 **However**，比较转折前后志愿者对新安排的看法。**只想体验，到这里就停下，无需确认导入。**
+
+示例是原创社区图书馆对话，不含音频。要在 Follow the Flow 里做完整练习，请在独立浏览器配置中确认导入。
 
 ![V3 真实网站的逐题证据预览，使用原创示例](./assets/screenshots/listening-evidence-preview-20261226.jpg)
 
@@ -24,6 +26,15 @@
 2. 「导入错题 → 获取 AI 提示词」，复制或下载当前 v2 提示词，连同上述资料和示例结构交给外部 AI。
 3. 核对完整原文、按顺序拆分的信息片段、信息流节点、逻辑信号和逐题选项证据。不要补造原文、答案或时间戳；额外注意未确认错因和潜在语音问题。
 4. 保存纯 UTF-8 JSON 文件，或粘贴纯 JSON 到网站；最多 50 题、2 MB。不要带 Markdown 代码围栏或数据库备份字段。
+
+[下载 v2 复盘指令](./listening-lab-prompt-v2.txt) · 优先使用网站内的最新指令。
+
+<details>
+<summary>已有 v1 文件？查看旧版资源</summary>
+
+[v1 示例](./listening-lab-example.json) · [v1 指令](./listening-lab-prompt.txt) 仅供兼容参考。要查看完整信息流，请使用 v2。
+
+</details>
 
 ## 03 / Follow the Flow：从整篇到逐题
 

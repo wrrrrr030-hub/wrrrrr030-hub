@@ -8,12 +8,16 @@
 
 ## 01 / 先体验，再导入自己的资料
 
-下载 [原创示例 JSON（原始文件）](https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/main/reading-lab-example.json)（若浏览器打开文本而非自动下载，按 Command+S / Ctrl+S 保存为 .json；也可使用下方 GitHub 文件页的下载按钮）。打开网站，点击左侧 **＋ 导入复盘**，选择 JSON，确认导入预检提示。进入「全部文章」打开示例。示例是原创短文与模拟作答，不是官方雅思真题，也不代表实际学习成绩。体验结束可删除这篇示例。
+1. 打开[阅读示例 JSON](./reading-lab-example.json)，点击文件右上角的下载图标。若浏览器只显示文字，用 Command+S 或 Ctrl+S 保存为 `.json`。
+2. 打开 Reading Lab，点击左侧 **＋ 导入复盘**，选择刚下载的文件。预检会列出新增、重复和无效数量。**只体验导入时，停在预检，不点确认。**
+3. 想练一道题，可在独立浏览器配置中确认导入。到 **全部文章 → P1** 找到「社区种子图书馆」，打开第 2 题，先找限定范围的原句，再看错因。
+
+示例成绩为 **2/3**，来自模拟作答。确认导入后会写入当前浏览器。[只看界面截图](./docs/core-interaction-walkthroughs.md#reading-lab-v18)
 
 ## 02 / 用 ChatGPT 或豆包生成你的复盘
 
 1. 准备阅读原文、题目、正确答案、自己的答案、真实做题日期和用时；可使用文字、清晰截图或自己有权使用的材料。
-2. 打开 ChatGPT 或豆包，上传 [JSON 示例（原始文件）](https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/main/reading-lab-example.json)，并复制 下方代码块中的完整 AI 复盘指令。
+2. 打开 ChatGPT 或豆包，上传 [JSON 示例（原始文件）](https://raw.githubusercontent.com/wrrrrr030-hub/wrrrrr030-hub/main/reading-lab-example.json)，并复制下方代码块中的完整 AI 复盘指令。
 3. 提交自己的阅读材料，要求 AI 按模板生成新 JSON，而不是重复示例。
 4. 核对答案、分数、译文和原文。资料不足时保留待核标记，不让 AI 猜测。
 5. 保存 AI 生成的 `.json` 文件。如果 AI 无法提供附件，复制纯 JSON 到纯文本编辑器（Mac 文本编辑需选“制作纯文本”），以 UTF-8 保存，检查扩展名不是 `.json.txt`。不要复制 Markdown 代码围栏。
@@ -25,7 +29,8 @@
 
 若链接打开纯文本而非自动下载，可使用浏览器保存功能，或进入 [JSON 文件页](https://github.com/wrrrrr030-hub/wrrrrr030-hub/blob/main/reading-lab-example.json) / [TXT 文件页](https://github.com/wrrrrr030-hub/wrrrrr030-hub/blob/main/reading-lab-prompt.txt)，点击右上角下载图标。保留原文件扩展名。
 
-### 完整 AI 指令
+<details>
+<summary>展开复制完整 AI 指令 · V18 沿用 V16 文件格式</summary>
 
 点击下方代码块右上角的复制图标（或手动全选复制），与示例 JSON、个人学习材料一起发送给 AI。
 
@@ -34,7 +39,7 @@ IELTS Reading Lab V16｜AI 复盘指令
 
 请依据我提供的阅读原文、题目、正确答案、个人答案、用时、日期和阅读 Passage 分类，以及附件 reading-lab-example.json，生成一份可导入 IELTS Reading Lab 的 UTF-8 JSON 文件。附件仅用于格式参考，不要复制示例文章或示例成绩。
 
-输出要求：顶层是一个 JSON 对象；保留 title、tier、practiceDate、score、duration、kind、weaknesses、quick、sections 字段。title 使用“中文标题｜English Title”；tier 仅填 P1、P2、P3 或空字符串；practiceDate 使用真实 YYYY-MM-DD，仅知月份用 YYYY-MM，不知道填空字符串并在 quick 标明待核（V16 可能自动补录为 2026-11，导入后需核对）；score 使用正确数/总题数，缺失填空字符串；duration 使用 MM:SS（实际用时）或空字符串；kind 为 article；weaknesses 是真实证据支持的错误机制字符串数组，未知用空数组；quick 是简短复盘摘要字符串。
+输出要求：顶层是一个 JSON 对象；保留 title、tier、practiceDate、score、duration、kind、weaknesses、quick、sections 字段。title 使用“中文标题｜English Title”；tier 仅填 P1、P2、P3 或空字符串；practiceDate 使用真实 YYYY-MM-DD，仅知月份用 YYYY-MM，不知道填空字符串并在 quick 标明待核（导入后核对日期，不编造日期）；score 使用正确数/总题数，缺失填空字符串；duration 使用 MM:SS（实际用时）或空字符串；kind 为 article；weaknesses 是真实证据支持的错误机制字符串数组，未知用空数组；quick 是简短复盘摘要字符串。
 
 sections 必须恰好包含以下八个 Markdown 正文字符串，顺序不可更改，即使网页显示顺序不同：
 1. 重点词汇与词汇盲点：英文、词性、中文语境义、题号、解题价值，区分真实生词与建议词汇。
@@ -49,9 +54,11 @@ sections 必须恰好包含以下八个 Markdown 正文字符串，顺序不可�
 请先核对原文和答案，无法识别的信息标注待核实；不编造学习成绩、题号、错误原因或时间。不要把缺失值写成假数据。只生成有效 JSON，不包含代码围栏、注释、尾逗号或 HTML；所有换行正确转义。如果支持文件生成，请提供可下载的 .json，文件名与 title 一致；如果不支持，只输出纯 JSON 文本，我将以 UTF-8 纯文本保存为 .json。
 ```
 
+</details>
+
 ## 03 / 导入并开始复习
 
-点击 **＋ 导入复盘**，可选一篇或多篇 JSON。核对预检中的新增、重复、无效数量，再确认。打开「全部文章」，用顶部 P1 / P2 / P3 筛选，核对标题与日期；未分类可在文章中补选。V16 的旧档案日期逻辑可能将未知日期补录为 2026-11，请核对后修正为真实日期（如已知）。
+点击 **＋ 导入复盘**，可选一篇或多篇 JSON。核对预检中的新增、重复、无效数量，再确认。打开「全部文章」，用顶部 P1 / P2 / P3 筛选，核对标题与日期；未分类可在文章中补选。旧档案如有默认日期，请按真实做题记录修正。
 
 ## 04 / 日常复习
 

@@ -55,6 +55,10 @@ V16 archived article reviews; V17 added cross-passage knowledge and V18 redesign
 
 **Design rationale:** move from passive collections toward scoped active retrieval, while keeping review activity distinct from demonstrated performance. The trade-off is that a first-time user has no eligible practice material until an example or actual review is available.
 
+![V18 evidence jump in real browser test](../assets/screenshots/interaction-20261226/reading-evidence.png)
+
+*Source-link and return interaction, actual synthetic-data test. [Complete V18 walkthrough](./core-interaction-walkthroughs.md#reading-lab-v18).*
+
 **Traceable changes:** [V17 cross-passage knowledge](https://github.com/wrrrrr030-hub/ielts-reading-lab/commit/bc56d65e85bdb91321fd7bba4f7354b69f1b38aa) · [V18 practice redesign](https://github.com/wrrrrr030-hub/ielts-reading-lab/commit/0a6c099e0f3822cff065e27c9e2214f811860b60) · [private memos](https://github.com/wrrrrr030-hub/ielts-reading-lab/commit/4d4c770d62585df59c5632b57e01e93d9c5b824a) · [check-ins](https://github.com/wrrrrr030-hub/ielts-reading-lab/commit/eab48be52461b9f70e23e8f8a7db3664499c7c39).
 
 **Research question:** can learners locate the evidence for a selected weakness and pick appropriate recall practice without mistaking frequency of review for improvement?
@@ -67,7 +71,11 @@ V16 archived article reviews; V17 added cross-passage knowledge and V18 redesign
 
 **Design trade-off:** a more nuanced practice model needs understandable labels and scope. More filters can add complexity; presets provide a starting point while advanced controls remain available.
 
-The source repo is private. The public [guide](../spellbook-guide.md) documents V9.2.0 status and historical screenshots. No current signed-in interface or independent retention result is claimed.
+![V9.2.0 preset reveals its filter criteria](../assets/screenshots/interaction-20261226/spellbook-filter.png)
+
+![V9.2.0 filtered results show recent and historical evidence](../assets/screenshots/interaction-20261226/spellbook-filter-results.png)
+
+*Actual V9.2.0 runtime with synthetic vocabulary and mock authentication/backend. [Full current correction and retest walkthrough](./core-interaction-walkthroughs.md#spellbook-v920). No production auth, audio reliability or learner retention claim.*
 
 ## Personal contribution and traceability
 

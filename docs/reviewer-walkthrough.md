@@ -44,21 +44,41 @@ Chinese labels: 学习资料库 = Resource library; 语料检索 = Corpus search
 
 [Launch application](https://wrrrrr030-hub.github.io/ielts-reading-lab/) · [V18 design evidence](./design-iterations.md#reading-lab--a-review-is-not-the-same-as-mastery)
 
-![Actual Reading Lab training workspace](../assets/screenshots/reading-training-20261226.jpg)
+![V18 Q2 error diagnosis: answers, source quote and next action](../assets/screenshots/interaction-20261226/reading-diagnosis.png)
 
-A reviewed passage and its evidence can become scoped vocabulary or paraphrase practice. The training centre offers active recall and recognition modes, with scope and direction controls. This screenshot shows a new empty local profile; the disabled start action is accurate. The public [original example JSON](../reading-lab-example.json) can be previewed/imported in a separate test profile if deeper hands-on exploration is needed.
+1. **Diagnose:** the fictional learner confuses the scope of “only”.
+2. **Locate:** jump to the highlighted original sentence and return to the question.
 
-Chinese labels: 训练中心 = Training centre; 同义替换 = Paraphrase; 语境配对 = Context matching; 词汇释义 = Word meaning.
+![V18 highlighted bilingual passage with return to Q2](../assets/screenshots/interaction-20261226/reading-evidence.png)
 
-*Actual live application on 26 Dec 2026. No personal record shown.*
+3. **Retrieve:** a source-linked paraphrase, *optional* → *not compulsory*, becomes a recall card.
+4. **Reflect:** reveal, self-rate, and practise weak items without rewriting the original score.
+
+![V18 recall with complete source and self-rating controls](../assets/screenshots/interaction-20261226/reading-recall.png)
+
+Chinese labels: 定位原文 = Locate passage; 同义替换回忆 = Paraphrase recall; 不确定 = Unsure; 记住了 = Remembered.
+
+*Actual isolated browser QA, 26 Dec 2026. [All seven screens](./core-interaction-walkthroughs.md#reading-lab-v18) · [Passed test](https://github.com/wrrrrr030-hub/ielts-reading-lab/actions/runs/51969671295).*
 
 ## Spellbook — distinguish correction from independent recall
 
-[Launch application](https://visionary-kangaroo-3617bf.netlify.app/) · [Public guide](../spellbook-guide.md)
+[Launch](https://visionary-kangaroo-3617bf.netlify.app/) · [Public guide](../spellbook-guide.md)
 
-<table><tr><td width="50%"><img src="../assets/spellbook/answer.jpg" alt="Letter-level spelling comparison in earlier version"></td><td width="50%"><img src="../assets/spellbook/retest.jpg" alt="Independent retest in earlier version"></td></tr><tr><td>Inspect the precise spelling difference.</td><td>Retest separately from correction.</td></tr></table>
+![V9.2.0 recent-independent-accuracy filter results](../assets/screenshots/interaction-20261226/spellbook-filter-results.png)
 
-A missing letter is visible as a difference, not just a wrong-answer icon. V9.2.0 distinguishes independent test attempts and recent accuracy from lifetime errors. The screenshots above show the historical V8.8.3 public walkthrough with simulated records, not V9.2.0's signed-in UI; the source stays private. The [current signed-out entry](../assets/screenshots/spellbook-entry-20261226.jpg) was inspected on 26 Dec 2026. A refreshed logged-in demo needs a dedicated synthetic test account.
+1. **Choose:** recent-five accuracy below 80% and at least four attempts selects three fictional words.
+2. **Attempt:** spell independently from a meaning prompt.
+3. **Inspect:** the letter-level comparison shows the missing final n.
+
+![V9.2.0 spelling comparison shows missing n in accommodation](../assets/screenshots/interaction-20261226/spellbook-feedback.png)
+
+4. **Correct and verify:** preserve first-pass accuracy; track correction and retest separately.
+
+![V9.2.0 separate deep-review retest state](../assets/screenshots/interaction-20261226/spellbook-retest.png)
+
+Chinese labels: 仍需巩固 = Needs consolidation; 近 5 次正确率 = Recent-five accuracy; 首次正确率 = First-pass accuracy; 纠错训练 = Correction; 本轮复测 = Retest.
+
+*Actual V9.2.0 application running in an isolated browser with fictional records and mocked login, backend and audio callbacks. Actual pronunciation and production cloud sync were not tested. [All eleven screens](./core-interaction-walkthroughs.md#spellbook-v920).*
 
 ## What the four tools share
 

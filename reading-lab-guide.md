@@ -55,9 +55,13 @@ sections 必须恰好包含以下八个 Markdown 正文字符串，顺序不可�
 
 ## 04 / 日常复习
 
-![V18 训练中心真实界面（空学习记录）](./assets/screenshots/reading-training-20261226.jpg)
+![V18 双语阅读与错题原文证据定位](./assets/screenshots/interaction-20261226/reading-evidence.png)
 
-*2026-12-26 线上截图。当前暂无可训练的记录，因此开始训练不可用。*
+![V18 有三条可训练内容的训练中心](./assets/screenshots/interaction-20261226/reading-training-setup.png)
+
+![V18 答案揭示、来源链接与自评按钮](./assets/screenshots/interaction-20261226/reading-recall.png)
+
+*2026-12-26 隔离浏览器测试，使用原创文章与模拟答题。[完整 7 张交互截图](./docs/core-interaction-walkthroughs.md#reading-lab-v18) · [通过的测试记录](https://github.com/wrrrrr030-hub/ielts-reading-lab/actions/runs/51969671295)。*
 
 - 阅读详情：切换按句或按段翻译，使用字号、正文宽度、左右栏及专注阅读设置。
 - 笔记：选中文本后使用高亮与批注工具，在「笔记本」集中查看。

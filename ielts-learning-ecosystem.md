@@ -2,7 +2,7 @@
 
 **Vera Wan · Product design / HCI / AI-assisted prototyping**
 
-[← Portfolio](./README.md) · [English reviewer walkthrough](./docs/reviewer-walkthrough.md) · [Design iterations](./docs/design-iterations.md) · [Release evidence](./docs/release-audit-2026-12-26.md)
+[← Portfolio](./README.md) · [English reviewer walkthrough](./docs/reviewer-walkthrough.md) · [Design iterations](./docs/design-iterations.md) · [Core interactions](./docs/core-interaction-walkthroughs.md) · [Release evidence](./docs/release-audit-2026-12-26.md)
 
 Four independently deployed learning workspaces, developed around my own IELTS preparation. The goal is not to provide another question bank or an automatic score predictor, but to help learners understand *why* a mistake happened, revisit the evidence, and practise the underlying skill independently.
 
@@ -30,9 +30,17 @@ Each product implements this loop differently. The applications do not automatic
 
 **Interaction flow.** Import reviewed passage → locate answer evidence in the bilingual reader → connect vocabulary, paraphrases and error tags across articles → select a targeted recall/matching exercise → revisit the article and record review check-ins.
 
-<img src="./assets/screenshots/reading-training-20261226.jpg" alt="Actual Reading Lab V18 training workspace with three modes and scope, direction and mastery controls" width="100%">
+**Core workflow — actual V18 browser evidence**
 
-*Actual live V18 screenshot, 26 Dec 2026; empty learning-record state. The disabled start button correctly reflects the absence of eligible practice material.*
+![Highlighted bilingual passage and return-to-Q2 action](./assets/screenshots/interaction-20261226/reading-evidence.png)
+
+*Keep source evidence visible and preserve the learner's location.*
+
+![Paraphrase recall, answer reveal, source link and three self-ratings](./assets/screenshots/interaction-20261226/reading-recall.png)
+
+*Turn a contextual phrase into practice; self-rating remains separate from reading performance.*
+
+[All seven Reading Lab screens](./docs/core-interaction-walkthroughs.md#reading-lab-v18) · [Passed QA](https://github.com/wrrrrr030-hub/ielts-reading-lab/actions/runs/51969671295) · fictional demo, 26 Dec 2026.
 
 **Design decisions**
 
@@ -114,12 +122,19 @@ Each product implements this loop differently. The applications do not automatic
 
 *Actual deployed V9.2.0 sign-in screen, 26 Dec 2026; no user account information. The source repository remains private.*
 
-<table>
-<tr><td width="50%"><img src="./assets/spellbook/answer.jpg" alt="Historical spelling feedback comparing correct and entered spelling"></td><td width="50%"><img src="./assets/spellbook/retest.jpg" alt="Historical delayed retest interface"></td></tr>
-<tr><td>Letter-level feedback</td><td>Delayed independent retest</td></tr>
-</table>
+**Core workflow — actual V9.2.0 browser evidence**
 
-*Earlier real product screenshots from the public V8.8.3 walkthrough, with simulated learning data; not screenshots of the V9.2.0 signed-in interface.*
+![Vocabulary filter results separate recent accuracy and lifetime mistakes](./assets/screenshots/interaction-20261226/spellbook-filter-results.png)
+
+*Recent-performance criteria remain visible, and historical counts are retained.*
+
+![Letter-level feedback reveals the missing n](./assets/screenshots/interaction-20261226/spellbook-feedback.png)
+
+*Make the error concrete and actionable.*
+
+![Separate retest state with correction and verification progress](./assets/screenshots/interaction-20261226/spellbook-retest.png)
+
+[All eleven Spellbook screens](./docs/core-interaction-walkthroughs.md#spellbook-v920) · passed private CI, 26 Dec 2026. Synthetic vocabulary and mock authentication, backend and audio lifecycle; real cloud sync and pronunciation not tested.
 
 **Design decisions**
 

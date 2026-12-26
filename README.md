@@ -14,7 +14,7 @@
 
 <p align="center">Creating things I wish existed.</p>
 
-<p align="center"><strong>Industrial Design · Human–Computer Interaction · Digital Products</strong><br><sub>Designing human-centred tools through information architecture, interaction design and AI-assisted prototyping.</sub></p>
+<p align="center"><strong>Industrial Design · Human–Computer Interaction · Digital Products</strong><br><sub>Designing human-centred tools for understanding complex information and working with AI.</sub></p>
 
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/ui/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
@@ -34,7 +34,8 @@
 <p align="center"><strong>IELTS Learning Ecosystem</strong><br><sub>Four independent tools for evidence-led learning.</sub></p>
 <p align="center">
   <a href="./ielts-learning-ecosystem.md"><img src="./assets/ui/project-link-case-study.svg" alt="Design case study" height="27"></a>&nbsp;
-  <a href="./docs/release-audit-2026-12-26.md"><img src="./assets/ui/project-link-release-audit.svg" alt="Release audit" height="27"></a>
+  <a href="./docs/reviewer-walkthrough.md"><img src="./assets/ui/project-link-walkthrough.svg" alt="English product walkthrough" height="27"></a>&nbsp;
+  <a href="./docs/design-iterations.md"><img src="./assets/ui/project-link-process.svg" alt="Design process" height="27"></a>
 </p>
 
 <p align="center">

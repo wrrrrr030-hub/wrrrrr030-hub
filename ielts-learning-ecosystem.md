@@ -2,9 +2,13 @@
 
 **Vera Wan · Product design / HCI / AI-assisted prototyping**
 
-[← Portfolio](./README.md) · [Verified release snapshot](./docs/release-audit-2026-12-26.md)
+[← Portfolio](./README.md) · [English reviewer walkthrough](./docs/reviewer-walkthrough.md) · [Design iterations](./docs/design-iterations.md) · [Release evidence](./docs/release-audit-2026-12-26.md)
 
 Four independently deployed learning workspaces, developed around my own IELTS preparation. The goal is not to provide another question bank or an automatic score predictor, but to help learners understand *why* a mistake happened, revisit the evidence, and practise the underlying skill independently.
+
+## Research interests
+
+Cognitive interaction, information architecture and human–AI collaboration: making complex evidence understandable and preserving the learner's agency. These are the design questions investigated through personal-use iteration, not claims of established research results.
 
 ## Problem framing
 
@@ -50,6 +54,16 @@ Each product implements this loop differently. The applications do not automatic
 
 *Actual live V3.0 screenshot, 26 Dec 2026. Original fictional community-library example; validated preview only, not saved to a learning record. This is the intake preview, not the subsequent full flow workspace.*
 
+**Core workflow — actual release-test evidence**
+
+<img src="./assets/screenshots/listening-flow-ci-20261221.png" alt="Follow the Flow V3 desktop question page, original answer A versus A and B, transcript evidence and an information-flow node" width="100%">
+
+*21 Dec 2026 · [Release QA run](https://github.com/wrrrrr030-hub/ielts-listening-lab/actions/runs/50773293077) · isolated Chromium browser with a synthetic question (not a real exam or learner record). The learner sees the answer and transcript in context; optional deep review is available at the upper right.*
+
+<table>
+<tr><td width="34%"><img src="./assets/screenshots/listening-flow-mobile-ci-20261221.png" alt="Mobile answer window and semantic match showing less nervous versus more confident"></td><td><strong>Responsive information priority</strong><p>The mobile layout places question links, answer evidence and semantic comparison in reading order. The example links “less nervous” to “more confident” instead of relying on identical words. The screenshot verifies the interface state, not listening ability.</p></td></tr>
+</table>
+
 **Design decisions**
 
 - Preserve the complete transcript and its ordered segments once, rather than duplicating disconnected excerpts.
@@ -69,6 +83,16 @@ Each product implements this loop differently. The applications do not automatic
 <img src="./assets/screenshots/writing-review-preview-20261226.jpg" alt="Actual Writing Lab review import preview displaying independent original and two illustrative target versions" width="100%">
 
 *Actual live Writing Lab screenshot, 26 Dec 2026. A short fictional chart example, with illustrative target fields rather than assessed IELTS bands; preview only, no essay was saved.*
+
+**Core workflow — actual release-test evidence**
+
+<img src="./assets/screenshots/writing-comparison-ci-20261221.png" alt="Side-by-side original essay and self revision, changes and associated knowledge panels" width="100%">
+
+*21 Dec 2026 · [Release browser CI](https://github.com/wrrrrr030-hub/ielts-writing-lab/actions/runs/50731877455) · synthetic software test of original/revision comparison; numbers and band-target controls are fixtures, not official scores.*
+
+<img src="./assets/screenshots/writing-library-ci-20261221.png" alt="Resource Library 4.1 showing purpose-based categories, filtered results and selected knowledge detail" width="100%">
+
+*Same release browser CI · synthetic corpus. Three panels preserve category context, result list and selected knowledge detail, including conditions of use.*
 
 **Design decisions**
 
@@ -105,10 +129,15 @@ Each product implements this loop differently. The applications do not automatic
 
 **Design trade-off.** Cloud persistence provides continuity but introduces authentication, network and pronunciation-quality dependencies. Technical readiness and actual learning outcomes need separate validation.
 
+## Design process and evaluation
+
+[Version-by-version design decisions, change evidence and trade-offs](./docs/design-iterations.md) · [Exploratory usability study protocol](./docs/usability-study-plan.md) (planned, not yet conducted).
+
 ## My role and evaluation approach
 
 - **My design contribution:** problem definition based on personal learning workflows, information architecture, interaction rules, visual direction, requirements, iterative product feedback and prioritisation.
-- **AI-assisted implementation:** code and documentation were developed with AI support; I direct the product decisions and review the behaviour. This portfolio does not present every implementation detail as manually authored.
+- **AI-assisted implementation:** I define requirements, interaction states, information structure, behaviour and release priorities; I use AI-assisted prototyping, code generation and debugging, then review behaviour and iterate. GitHub commits and CI provide technical traceability, not a claim that I manually wrote all code.
+- **What I want to investigate next:** how progressive disclosure, evidence traceability and choice of review depth affect task completion, cognitive effort and independent learning.
 - **Evidence of iteration:** [Reading check-ins](https://github.com/wrrrrr030-hub/ielts-reading-lab/commit/eab48be52461b9f70e23e8f8a7db3664499c7c39), [Listening flow-first release](https://github.com/wrrrrr030-hub/ielts-listening-lab/commit/fa1da0fa85622d12efc8df09a18e4c764d58ced4), [Writing Library 4.1 navigation](https://github.com/wrrrrr030-hub/ielts-writing-lab/commit/87e3132c37961a707caf2d1dfe2555dd8a20a51e).
 - **Validation boundary:** personal-use iteration, source/CI/deployment evidence and inspected interface states are documented. Formal comparative usability research, independent user outcomes and causal IELTS-score improvement have not been established here. Future evaluation should measure task completion, time to finding evidence, usability issues and independent delayed recall with consenting learners.
 

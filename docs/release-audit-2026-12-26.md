@@ -24,3 +24,7 @@ All four products' deployed revision/version are consistent with the audited sou
 ## Keeping documentation current
 
 Use the product source/deployment records as the authority for release status; version labels in the shell and feature modules may differ. Covers are illustrative, date screenshots and describe the visible state, use only original or authorised demo material, and never infer user research or measurable learning gains from a screenshot.
+
+## Documentation follow-up
+
+The audited runtime revisions remain the reference for this dated snapshot. On 26 Dec 2026, documentation-only PRs were merged in Reading ([#10](https://github.com/wrrrrr030-hub/ielts-reading-lab/pull/10)), Listening ([#9](https://github.com/wrrrrr030-hub/ielts-listening-lab/pull/9)), and Writing ([#18](https://github.com/wrrrrr030-hub/ielts-writing-lab/pull/18)), plus the private Spellbook repository. Their diffs contained only README and maintenance documents. These new Git commit identifiers do not represent new application functionality. The public reviewer walkthrough now also includes actual synthetic browser-test screenshots retained from the 21 Dec Listening and Writing release CI artifacts, not newly observed production user sessions.

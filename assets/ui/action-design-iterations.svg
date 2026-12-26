@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="32" viewBox="0 0 158 32">
+<title>Design Iterations</title>
+<rect x=".5" y=".5" width="157" height="31" rx="9" fill="#FAF5F0" stroke="#DACBC2"/>
+<text x="69" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="13" fill="#463A38">Design Iterations</text>
+<path transform="translate(132 9)" d="M2 12 12 2M3 2h9v9" stroke="#865442" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

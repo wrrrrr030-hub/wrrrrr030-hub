@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="38" viewBox="0 0 144 38">
+<title>Launch App</title>
+<rect x=".5" y=".5" width="143" height="37" rx="9" fill="#493735" stroke="#926E61"/>
+<text x="62" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">Launch App</text>
+<path transform="translate(118 12)" d="M2 12 12 2M3 2h9v9" stroke="#FFCAAB" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

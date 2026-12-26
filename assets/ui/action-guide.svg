@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="32" viewBox="0 0 83 32">
+<title>Guide</title>
+<rect x=".5" y=".5" width="82" height="31" rx="9" fill="#FAF5F0" stroke="#DACBC2"/>
+<text x="31.5" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="13" fill="#463A38">Guide</text>
+<path transform="translate(57 9)" d="M2 2h10v11H2zM5 5h4M5 8h3" stroke="#865442" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

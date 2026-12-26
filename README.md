@@ -67,8 +67,16 @@ Practise spelling words from your own list.<br><br>
 
 <a href="https://wrrrrr030-hub.github.io/wrrrrr030-hub/"><img src="./assets/ui/action-interactive-demo.svg" alt="Interactive Demo" height="32"></a>&nbsp; <a href="./docs/reviewer-walkthrough.md"><img src="./assets/ui/action-walkthrough.svg" alt="Walkthrough" height="32"></a>&nbsp; <a href="./docs/design-iterations.md"><img src="./assets/ui/action-design-iterations.svg" alt="Design Iterations" height="32"></a>
 
-- <a href="./docs/case-studies/listening-lab.md"><img src="./assets/ui/action-listening-lab.svg" alt="Listening Lab" height="32"></a> — How can learners find where they lost the thread?
-- <a href="./docs/case-studies/writing-lab.md"><img src="./assets/ui/action-writing-lab.svg" alt="Writing Lab" height="32"></a> — How can feedback from one draft help with the next?
+<table>
+<tr>
+<td align="center" valign="middle"><a href="./docs/case-studies/listening-lab.md"><img src="./assets/ui/action-listening-lab.svg" alt="Listening Lab" width="138" height="32" align="middle"></a></td>
+<td valign="middle">How can learners find where they lost the thread?</td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="./docs/case-studies/writing-lab.md"><img src="./assets/ui/action-writing-lab.svg" alt="Writing Lab" width="138" height="32" align="middle"></a></td>
+<td valign="middle">How can feedback from one draft help with the next?</td>
+</tr>
+</table>
 
 ## Resources & Support
 

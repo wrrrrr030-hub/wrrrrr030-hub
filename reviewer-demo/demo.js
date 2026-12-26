@@ -37,6 +37,8 @@ function selectOption(option) {
 }
 all('[data-segment]').forEach(button=>button.addEventListener('click',()=>selectSegment(button.dataset.segment)));
 all('[data-option]').forEach(button=>button.addEventListener('click',()=>selectOption(button.dataset.option)));
+$('jump-evidence').addEventListener('click',()=>{$('option-evidence').focus();$('option-evidence').scrollIntoView({block:'center'});});
+$('return-question').addEventListener('click',()=>{$('question-panel').focus();$('question-panel').scrollIntoView({block:'start'});});
 const next = {paraphrase:'Next action: practise recognising “stay” and “remain” in a new context.',attention:'Next action: follow the contrast marker and trace both outcomes in order.',uncertain:'Next action: compare each option against the transcript; revisit the original audio if available.'};
 all('[data-cause]').forEach(button=>button.addEventListener('click',()=>{const cause=button.dataset.cause; pressed('[data-cause]','cause',cause); $('next-action').textContent=next[cause];}));
 $('reset-listen').addEventListener('click',()=>{selectOption('A');pressed('[data-cause]','cause','');$('next-action').textContent='Choose a cause to see a targeted next action.';$('deep-review').open=false;$('listen-note').value='';});

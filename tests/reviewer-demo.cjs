@@ -38,6 +38,12 @@ const server = http.createServer((req,res)=>{
       assert.match(await page.locator('#option-evidence').innerText(),/remain ↔ stay/);
       assert.equal(await page.locator('#s3').evaluate(el=>el.classList.contains('selected')),true);
       assert.equal(await page.locator('#original-answer').innerText(),'A');
+      if(width<=1000){
+        await page.getByRole('button',{name:/View linked evidence/}).click();
+        assert.equal(await page.evaluate(()=>document.activeElement.id),'option-evidence');
+        await page.getByRole('button',{name:/Return to question/}).click();
+        assert.equal(await page.evaluate(()=>document.activeElement.id),'question-panel');
+      }
       await page.getByRole('button',{name:'Missed paraphrase'}).click();
       assert.match(await page.locator('#next-action').innerText(),/practise recognising/);
       await page.getByText('Optional deeper review',{exact:true}).click();

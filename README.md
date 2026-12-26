@@ -14,6 +14,8 @@
 
 <p align="center">Creating things I wish existed.</p>
 
+<p align="center"><strong>Industrial Design · Human–Computer Interaction · Digital Products</strong><br><sub>Designing human-centred tools through information architecture, interaction design and AI-assisted prototyping.</sub></p>
+
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/ui/nav-reading.svg" alt="Reading Lab" height="34"></a>&nbsp;
   <a href="https://wrrrrr030-hub.github.io/ielts-listening-lab/"><img src="./assets/ui/nav-listening.svg" alt="Listening Lab" height="34"></a>&nbsp;
@@ -27,7 +29,10 @@
 
 ---
 
-<h3 align="center">Selected Works</h3>
+<h3 align="center">Selected Works · IELTS Learning Ecosystem</h3>
+<p align="center">Four independent tools, one learning philosophy: turn mistakes into evidence, reusable knowledge and purposeful practice.</p>
+<p align="center"><sub>Capture → Understand → Practice → Reflect</sub></p>
+<p align="center"><a href="./ielts-learning-ecosystem.md"><strong>Design case study &amp; real product screens</strong></a> &nbsp;·&nbsp; <a href="./docs/release-audit-2026-12-26.md">Verified release snapshot</a></p>
 
 <p align="center">
   <a href="https://wrrrrr030-hub.github.io/ielts-reading-lab/"><img src="./assets/covers/reading-lab-launch.webp" width="48%" alt="IELTS Reading Lab — bilingual reading and learning analytics"></a>&nbsp;
@@ -53,10 +58,12 @@
 
 ---
 
+<p align="center"><sub>Four independently deployed applications; they share a design philosophy, not a single account or database. External AI processing is optional and never automatic.</sub></p>
+
 <details>
 <summary>Quick Start &amp; Data Privacy · 快速上手与数据隐私</summary>
 
-准备学习材料 → 打开对应使用指南 → 复制 AI 指令并下载示例 JSON → 提交给 ChatGPT / 豆包 → 核对并导入生成的文件。
+准备学习材料 → 打开对应使用指南 → 使用网站当前 AI 指令与示例 JSON → 核对并导入生成的文件。也可使用手动入口；Listening Lab V3 支持 v2 整篇档案协议，并兼容 v1。
 
 首次使用建议先下载对应 JSON 示例体验。无需配置 API，外部 AI 服务的使用额度由其自身规则决定。示例为原创演示资料，非官方雅思真题。
 

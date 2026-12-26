@@ -1,0 +1,138 @@
+{
+  "format": "ielts-listening-lab.ai-review",
+  "version": 2,
+  "listeningArchive": {
+    "title": "Community library programme · Demo",
+    "section": "p3",
+    "transcript": "At first, volunteers were unsure about the new timetable. However, the revised plan made shifts easier to arrange. More visitors now stay for the afternoon workshops.",
+    "segments": [
+      {
+        "id": "s1",
+        "order": 1,
+        "speaker": "Coordinator",
+        "text": "At first, volunteers were unsure about the new timetable."
+      },
+      {
+        "id": "s2",
+        "order": 2,
+        "speaker": "Coordinator",
+        "text": "However, the revised plan made shifts easier to arrange."
+      },
+      {
+        "id": "s3",
+        "order": 3,
+        "speaker": "Coordinator",
+        "text": "More visitors now stay for the afternoon workshops."
+      }
+    ],
+    "informationFlow": [
+      {
+        "id": "f1",
+        "title": "Initial uncertainty",
+        "summary": "Volunteers are unsure about the timetable.",
+        "segmentIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "f2",
+        "title": "Two improvements",
+        "summary": "The new plan improves shift scheduling and workshop attendance.",
+        "segmentIds": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "logicSignals": [
+      {
+        "segmentId": "s2",
+        "signal": "However",
+        "function": "转折：从最初的不确定转向方案效果",
+        "questionNos": [
+          "28"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "sourceBook": "Original demo",
+      "section": "p3",
+      "questionNo": "28",
+      "questionType": "多选",
+      "stem": "Which TWO improvements followed the timetable change?",
+      "options": [
+        "A. Volunteers can organise their shifts more easily.",
+        "B. More visitors remain for afternoon activities."
+      ],
+      "myAnswer": "A",
+      "correctAnswer": "A,B",
+      "acceptedAnswers": [],
+      "wordLimit": "",
+      "diagramNote": "",
+      "transcriptExcerpt": "However, the revised plan made shifts easier to arrange. More visitors now stay for the afternoon workshops.",
+      "answerSentence": "More visitors now stay for the afternoon workshops.",
+      "locatingWord": "stay",
+      "answerPosition": "",
+      "suggestedMainError": "同义替换未识别",
+      "suggestedSubError": "",
+      "reason": "remain for afternoon activities paraphrases stay for the afternoon workshops.",
+      "structureNote": "Two improvements follow a contrast marker.",
+      "note": "Track the change after however.",
+      "relations": [
+        {
+          "label": "stay ↔ remain",
+          "cue": "More visitors remain for afternoon activities.",
+          "audio": "More visitors now stay for the afternoon workshops.",
+          "relationType": "语义改述",
+          "sentence": "More visitors now stay for the afternoon workshops.",
+          "tags": "同义替换"
+        }
+      ],
+      "traps": [],
+      "sounds": [],
+      "uncertainties": [],
+      "answerEvidence": {
+        "segmentIds": [
+          "s2",
+          "s3"
+        ],
+        "answerWindow": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "logicalSignals": [
+          {
+            "segmentId": "s2",
+            "signal": "However",
+            "function": "转折"
+          }
+        ],
+        "semanticMatches": [
+          {
+            "option": "A",
+            "optionText": "Volunteers can organise their shifts more easily.",
+            "audioText": "the revised plan made shifts easier to arrange",
+            "relationType": "语义改述",
+            "explanation": "Organising shifts corresponds to arranging shifts.",
+            "confidence": "high",
+            "verdict": "correct"
+          },
+          {
+            "option": "B",
+            "optionText": "More visitors remain for afternoon activities.",
+            "audioText": "More visitors now stay for the afternoon workshops.",
+            "relationType": "语义改述",
+            "explanation": "Remain corresponds to stay; workshops are activities.",
+            "confidence": "high",
+            "verdict": "correct"
+          }
+        ],
+        "distractors": []
+      }
+    }
+  ],
+  "unresolved": []
+}
